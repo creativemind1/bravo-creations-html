@@ -7,15 +7,31 @@
     <meta name="viewport" content="width=device-width, minimum-scale=1, maximum-scale=1">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <link rel="stylesheet" type="text/css" href="./assets/css/style.css">
+    <link rel="stylesheet" type="text/css" href="./assets/icons/style.css" />
     <title>Brawo Creations</title>
 </head>
 
 <body>
     <div class="restoration-main">
         <div class="main-section">
-            <header class="">
+            <header class="flex1">
                 <div class="container">
-                    <div class="box"><a href="" class="menu">Menu</a></div>
+                    <div class="box">
+                        <a href="javascript:void(0);" class="menu" onclick="openNav()"> ☰Menu</a>
+                        <div id="mySidepanel" class="sidepanel">
+                            <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+                            <div class="sideBar">
+                                <a href="#"><span>01</span>Home</a>
+                                <a href="#"><span>02</span>Services</a>
+                                <a href="#"><span>03</span>Gallery</a>
+                                <a href="#"><span>04</span>Bravo Vs Others</a>
+                                <a href="#"><span>05</span>Production Process</a>
+                                <a href="#"><span>06</span>F.A.Q</a>
+                                <a href="#"><span>07</span>About Us</a>
+                                <a href="#"><span>08</span>Contacts</a>
+                            </div>
+                        </div>
+                    </div>
                     <div class="box"><a href="" class="logo"></a></div>
                     <div class="box"><a href="" class="register">Register / login </a>
                         <a href="" class="quote-text">Start a new Quote </a>
@@ -23,26 +39,122 @@
                 </div>
             </header>
             <div class="container">
-                <div class="box1"><h6>Back</h6></div>
-                <div class="box1"><h1>restoration</h1></div>
+                <div class="box1">
+                    <h6><span class="icon-back"></span>Back</h6>
+                </div>
+                <div class="box2">
+                    <h1>Restoration</h1>
+                </div>
             </div>
             <section class="restoration-section">
                 <div> <img src="./assets/images/restoration/restore-home.png" alt="Home" class="restoration-bg"></div>
-                    <div class="jewel-vector">
-                        <div> <img src="./assets/images/restoration/jewel.png" alt="Home" class="jewel"></div>
-                        <div> <img src="./assets/images/restoration/vector.png" alt="Home" class="vector"></div>
+                <div class="jewel-vector">
+                    <div> <img src="./assets/images/restoration/jewel.png" alt="Home" class="jewel">
                     </div>
-            </section>
-            <footer class="">
-                <div class="container">
-                    <div class="box"><a href="" class="menu">+78 066 317 70 04</a></div>
-                    <div class="box"><a href="" class="menu"></a></div>
-                    <div class="box"><a href="" class="register"></a></div>
+                    <div> <img src="./assets/images/restoration/vector.png" alt="Home" class="bannerTopLogo">
+                        <img src="./assets/images/restoration/ellipse.png" alt="Home" class=" ellipse">
+                    </div>
                 </div>
-            </footer>
+            </section>
+            <!-- <footer class="">
+                <div class="container">
+                    <div class="box"><a href="" class="phoneNumber">+78 066 317 70 04</a></div>
+                    <div class="box"><a href="" class="arrowBtn"><span class="icon-back ">
+                            </span>
+                            <span class="icon-arrow"></span></a></div>
+                    <div class="box">
+                        <ul class="social-media register">
+                            <li><a href="#">
+                                    <i class="icon-email f12"></i> </a>
+                            </li>
+                            <li>
+                                <a href="#"><i class="icon-facebook"></i></a>
+                            </li>
+                            <li>
+                                <a href="#"><i class="icon-instagram"></i></a></li>
+                            <li>
+                                <a href="#"><i class="icon-message"></i></a></li>
+                        </ul>
+                    </div>
+            </footer> -->
+        </div>
+
+
+    </div>
+    <div class="restoration-2">
+        <div class="order">
+            <div class="order1">
+                <h1>Place an order</h1>
+                <span class="icon-facebook"></span>
+            </div>
+            <div>
+                <h4>There are many variations of passages of Lorem Ipsum available.</h4>
+            </div>
+        </div>
+        <div class="restorationTitle">
+            <h1>Restoration Title</h1>
+            <span>
+                There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                alteration in some form, by injected humour, or randomised words which don't look even slightly
+                believable.
+            </span>
+            <span>
+                If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything
+                embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend to
+                repeat predefined chunks as necessary, making this the first true generator on the Internet. It uses
+                a dictionary of over 200 Latin words, combined with a handful of model sentence structures, to
+                generate Lorem Ipsum which looks reasonable. The generated Lorem Ipsum is therefore always free from
+                repetition, injected humour, or non-characteristic words etc.
+            </span>
+            <span>
+                The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested.
+                Sections 1.10.32 and 1.10.33 from "de Finibus Bonorum et Malorum" by Cicero are also reproduced in
+                their exact original form, accompanied by English versions from the 1914 translation by H. Rackham.
+            </span>
+        </div>
+        <div class="restorationImage">
+            <img src="./assets/images/restoration/restoration-ring.png" alt="Home">
+        </div>
+    </div>
+    <div class="restoration-3">
+        <img src="./assets/images/restoration/restoration-melt.png" alt="Home">
+        <div class="restoration-4">
+            <div class="restorationOrder">
+                <h1>There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                    alteration</h1>
+                <span>There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                    alteration in some form, by injected humour, or randomised words which don't look even slightly
+                    believable.</span>
+                <span>
+                    <img src="./assets/images/restoration/place-an-order.png" alt="Home">
+                </span>
+            </div>
+            <div class="bottomImages">
+                <img src="./assets/images/restoration/restoration-slide1.png" alt="Home">
+                <img src="./assets/images/restoration/restoration-slide2.png" alt="Home">
+                <img src="./assets/images/restoration/restoration-slide3.png" alt="Home">
+                <img src="./assets/images/restoration/restoration-slide4.png" alt="Home">
+            </div>
+        </div>
+        <div class="box"><a href="" class="arrowBtn"><span class="icon-back ">
+                </span>
+                <span class="icon-arrow"></span></a>
         </div>
     </div>
 
+
+    <script>
+        function openNav() {
+            document.getElementById("mySidepanel").style.width = "28%";
+            document.getElementById("mySidepanel").style.borderRight = "1px solid #cda870";
+        }
+
+        function closeNav() {
+            document.getElementById("mySidepanel").style.width = "0";
+            document.getElementById("mySidepanel").style.borderRight = "none";
+
+        }
+    </script>
 </body>
 
 </html>

@@ -19,6 +19,10 @@
   font-family: PlayfairDisplay-Italic;
   src: url(../fonts/PlayfairDisplay-Italic.ttf);
 }
+@font-face {
+  font-family: Lato-Regular;
+  src: url(../fonts/Lato.regular.ttf);
+}
 body,
 html {
   margin: 0;
@@ -257,22 +261,20 @@ p {
   background-repeat: no-repeat;
   width: 79px;
   height: 80px;
+  z-index: 1;
 }
 .quote-text {
   background-color: #cda870;
   border-radius: 50px;
   padding: 10px;
 }
-
 .explore img {
   width: 90px;
   height: 90px;
 }
-
 .home-body i {
   font-family: PlayfairDisplay-Italic;
 }
-
 .container {
   display: flex;
 }
@@ -282,31 +284,26 @@ p {
   justify-content: center;
   align-items: center;
 }
-
 .box a {
   color: #fff;
 }
-
-.menu {
+.menu,
+.phoneNumber {
   margin-right: auto;
 }
-
 .register {
   margin-left: auto;
   flex: 0.4;
 }
-
 .heading h1 {
   font-size: 4rem;
   font-weight: 100;
   line-height: 4.4rem;
 }
-
 .heading {
   position: relative;
   text-align: center;
 }
-
 .main-section {
   display: flex;
   flex: 1;
@@ -318,15 +315,29 @@ p {
 .restoration-main .box a {
   color: #000;
 }
-.restoration-main .box a.quote-text {
+.restoration-main .box a.quote-text,
+.restoration-main .box .sidepanel a {
   color: #fff;
 }
-.box1 {
+.box2 {
   flex: 1;
   display: flex;
   align-items: center;
+  z-index: 1;
+  position: relative;
+  font-size: 25px;
 }
 
+.box2 h1,
+.restorationTitle h1 {
+  font-weight: 100;
+}
+.box1 {
+  flex: 0.75;
+  display: flex;
+  align-items: center;
+  color: #000;
+}
 .restoration-bg {
   position: relative;
   left: 0;
@@ -341,7 +352,6 @@ p {
   flex: 1;
   background-color: #fff;
 }
-
 .restoration-main .main-section {
   display: flex;
   flex: 1;
@@ -351,8 +361,6 @@ p {
 }
 .jewel-vector {
   display: flex;
-  /* flex-direction: column; */
-  /* align-items: center; */
   position: absolute;
   top: 0;
   left: 0;
@@ -362,11 +370,28 @@ p {
 .restoration-section {
   position: relative;
 }
+
 .jewel {
   position: relative;
+  z-index: 99;
 }
-.vector {
+
+.bannerTopLogo {
   position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 76px;
+  margin: auto;
+}
+.ellipse {
+  bottom: 0px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 133px;
+
+  margin: auto;
 }
 .social-media {
   display: flex;
@@ -379,12 +404,10 @@ p {
   padding: 8px;
   font-size: 14px;
 }
-
 .home-body {
   display: flex;
   justify-content: center;
 }
-
 .explore {
   position: absolute;
   right: 0;
@@ -392,7 +415,185 @@ p {
   left: 51%;
   margin: auto;
 }
-
 .f12 {
   font-size: 12px;
+}
+.sidepanel {
+  width: 0;
+  position: fixed;
+  z-index: 5;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: #111;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+.sidepanel a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 30px;
+  color: #fff;
+  display: block;
+  transition: 0.3s;
+  line-height: 4rem;
+}
+.sidepanel a:hover,
+.restoration-main .box .sidepanel a:hover {
+  color: #cda870;
+  text-decoration: underline;
+  font-family: PlayfairDisplay-Italic;
+}
+.sidepanel .closebtn {
+  position: absolute;
+  top: 0;
+  left: 0px;
+  font-size: 36px;
+}
+.sideBar {
+  margin: 30px 30px;
+}
+.sideBar a {
+  position: relative;
+}
+.sideBar span {
+  position: absolute;
+  top: -6px;
+  left: 12px;
+  font-size: 12px;
+  font-family: Lato-Regular;
+}
+
+.sidepanel .closebtn:hover,
+.restoration-main .box .sidepanel .closebtn:hover {
+  font-family: PlayfairDisplay-Regular;
+  text-decoration: none;
+}
+
+.arrowBtn span {
+  background-color: #fff;
+  color: #000;
+  font-size: 8px;
+  border-radius: 50%;
+  padding: 12px;
+  margin: 0 3px;
+}
+/* /////////////////////// */
+.swiper-container {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #fff;
+
+  /* Center slide text vertically */
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  -webkit-align-items: center;
+  align-items: center;
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.restoration-main .container {
+  margin: 20px;
+}
+
+.restoration-2 {
+  display: flex;
+  flex: 1;
+  padding: 100px 100px 100px 45px;
+  background: #e5e5e5;
+  justify-content: space-between;
+}
+
+.restoration-2 .order {
+  flex: 0.35;
+}
+
+.order1 {
+  display: flex;
+  align-items: center;
+}
+
+.order1 h1 {
+  font-size: 16px;
+  border: 2px solid #cda870;
+  border-radius: 50px;
+  padding: 5px 15px;
+  margin: 0 8px 0 0;
+}
+.order1 span {
+  border: 1px solid #e5e5e5;
+  border-radius: 50%;
+  font-size: 23px;
+  padding: 6px;
+}
+.restorationTitle {
+  display: flex;
+  flex-direction: column;
+  flex: 0.44;
+  justify-content: space-between;
+}
+
+.restoration-2 .Image {
+  flex: 0.8;
+}
+
+.restorationImage img {
+  width: 506px;
+  height: 506px;
+}
+
+.restoration-3 img {
+  width: 100%;
+}
+
+.restoration-3 .restorationOrder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 55px;
+}
+
+.bottomImages {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.bottomImages img {
+  width: 350px;
+}
+
+.restoration-4 {
+  padding: 100px 40px 40px;
+  background: #e5e5e5;
+}
+
+.restoration-3 .arrowBtn span {
+  background-color: #000;
+  color: #fff;
+  font-size: 8px;
+  border-radius: 50%;
+  padding: 12px;
+  margin: 0 3px;
+}
+
+.restoration-3 .box {
+  background-color: #e5e5e5;
 }
