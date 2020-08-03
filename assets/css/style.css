@@ -314,6 +314,7 @@ p {
 
 .restoration-main .box a {
   color: #000;
+  font-weight: 600;
 }
 .restoration-main .box a.quote-text,
 .restoration-main .box .sidepanel a {
@@ -367,7 +368,8 @@ p {
   right: 0;
   justify-content: center;
 }
-.restoration-section {
+.restoration-section,
+.aboutUs-footer {
   position: relative;
 }
 
@@ -525,7 +527,8 @@ p {
   flex: 0.35;
 }
 
-.order1 {
+.order1,
+.aboutUs-section {
   display: flex;
   align-items: center;
 }
@@ -573,11 +576,10 @@ p {
 .bottomImages {
   display: flex;
   justify-content: space-between;
-  width: 100%;
 }
 
 .bottomImages img {
-  width: 350px;
+  width: 438px;
 }
 
 .restoration-4 {
@@ -596,4 +598,80 @@ p {
 
 .restoration-3 .box {
   background-color: #e5e5e5;
+}
+
+.footerBtn {
+  position: absolute;
+  bottom: 4px;
+  right: 0;
+  left: 0;
+}
+.footerBtn .container a {
+  color: #fff;
+}
+
+.footer-1 .container a {
+  color: #000;
+}
+
+.footer-1 {
+  background: #fff;
+  padding: 30px 40px;
+}
+
+.social-media li:hover {
+  background-color: #cda870;
+  color: #fff;
+  border: none;
+}
+
+.bannerBottomLogo {
+  position: absolute;
+  top: -32px;
+}
+
+.bannerIcon {
+  position: absolute;
+  top: 10px;
+  color: black;
+}
+
+.mission {
+  text-align: center;
+}
+
+.ourMission {
+  color: #cda870;
+  font-size: 20px;
+}
+
+.mission h1 {
+  font-size: 38px;
+  font-weight: 100;
+}
+
+.ourMission1 {
+  color: #000000;
+  opacity: 0.5;
+}
+
+.expertImages {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.expertImages .card {
+  background: #f6f6f6;
+  width: 440px;
+  padding: 40px 20px 0px;
+}
+
+.aboutUs-section {
+  background: #fff;
+  margin: 90px 40px;
+}
+
+.mainAboutUs {
+  background: #f6f6f6;
 }
