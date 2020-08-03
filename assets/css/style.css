@@ -277,6 +277,7 @@ p {
 }
 .container {
   display: flex;
+  justify-content: center;
 }
 .box {
   flex: 1;
@@ -295,7 +296,8 @@ p {
   margin-left: auto;
   flex: 0.4;
 }
-.heading h1 {
+.heading h1,
+.main-heading {
   font-size: 4rem;
   font-weight: 100;
   line-height: 4.4rem;
@@ -596,7 +598,8 @@ p {
   margin: 0 3px;
 }
 
-.restoration-3 .box {
+.restoration-3 .box,
+.gallery-main {
   background-color: #e5e5e5;
 }
 
@@ -674,4 +677,25 @@ p {
 
 .mainAboutUs {
   background: #f6f6f6;
+}
+
+.galleryImages {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background: #e5e5e5;
+  position: relative;
+}
+.galleryImages div {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px 0px;
+}
+.galleryFooter {
+  /* position: absolute; */
+  top: 0;
+  left: 0;
+  right: 0;
+  justify-content: center;
+  bottom: 0;
 }
