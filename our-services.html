@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, minimum-scale=1, maximum-scale=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <link rel="stylesheet" type="text/css" href="./assets/css/style.css">
+    <link rel="stylesheet" type="text/css" href="./assets/icons/style.css" />
+    <title>Brawo Creations</title>
+</head>
+
+<body>
+    <div class="restoration-main gallery-main">
+        <div class="main-section">
+            <header class="flex2">
+                <div class="container">
+                    <div class="box">
+                        <a href="javascript:void(0);" class="menu" onclick="openNav()"> ☰Menu</a>
+                        <div id="mySidepanel" class="sidepanel">
+                            <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+                            <div class="sideBar">
+                                <a href="#"><span>01</span>Home</a>
+                                <a href="#"><span>02</span>Services</a>
+                                <a href="#"><span>03</span>Gallery</a>
+                                <a href="#"><span>04</span>Bravo Vs Others</a>
+                                <a href="#"><span>05</span>Production Process</a>
+                                <a href="#"><span>06</span>F.A.Q</a>
+                                <a href="#"><span>07</span>About Us</a>
+                                <a href="#"><span>08</span>Contacts</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="box"><a href="" class="logo"></a></div>
+                    <div class="box"><a href="" class="register">Register / login </a>
+                        <a href="" class="quote-text">Start a new Quote </a>
+                    </div>
+                </div>
+            </header>
+            <div class="container">
+                <h1 class="main-heading">Our <i class="Italic">Services</i> </h1>
+            </div>
+
+            <footer class="testimonal-footer galleryFooter">
+                <div class="container">
+                    <div class="box"><a href="" class="phoneNumber">+78 066 317 70 04</a></div>
+                    <div class="box"><a href="" class="arrowBtn"><span class="icon-up ">
+                            </span>
+                    </div>
+                    <div class="box">
+                        <ul class="social-media register">
+                            <li><a href="#">
+                                    <i class="icon-email f12"></i> </a>
+                            </li>
+                            <li>
+                                <a href="#"><i class="icon-facebook"></i></a>
+                            </li>
+                            <li>
+                                <a href="#"><i class="icon-instagram"></i></a></li>
+                            <li>
+                                <a href="#"><i class="icon-message"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+
+    <script>
+        function openNav() {
+            document.getElementById("mySidepanel").style.width = "28%";
+            document.getElementById("mySidepanel").style.borderRight = "1px solid #cda870";
+        }
+
+        function closeNav() {
+            document.getElementById("mySidepanel").style.width = "0";
+            document.getElementById("mySidepanel").style.borderRight = "none";
+
+        }
+    </script>
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js">
+        var swiper = new Swiper('.swiper-container', {
+            pagination: {
+                el: '.swiper-pagination',
+                type: 'progressbar',
+            },
+            navigation: {
+                nextEl: '.icon-arrow',
+                prevEl: '.icon-back',
+            },
+        });</script>
+</body>
+
+</html>

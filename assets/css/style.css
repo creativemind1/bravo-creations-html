@@ -272,7 +272,8 @@ p {
   width: 90px;
   height: 90px;
 }
-.home-body i {
+.home-body i,
+.Italic {
   font-family: PlayfairDisplay-Italic;
 }
 .container {
@@ -513,6 +514,9 @@ p {
   flex: 1;
 }
 
+.flex2 {
+  flex: 0;
+}
 .restoration-main .container {
   margin: 20px;
 }
@@ -698,4 +702,149 @@ p {
   right: 0;
   justify-content: center;
   bottom: 0;
+}
+
+.bravoImages {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 44px;
+}
+
+.otherBrand {
+  display: flex;
+  flex-direction: column;
+  flex: 0.8;
+  justify-content: center;
+  text-align: end;
+  width: 53%;
+  margin: 0 0 0 auto;
+}
+
+.bravoBrand {
+  display: flex;
+  flex-direction: column;
+  flex: 0.8;
+  justify-content: center;
+  width: 53%;
+  margin: 0 auto 0 0;
+}
+
+.bravo-1 {
+  display: flex;
+}
+
+.bravo-1 img {
+  width: 88%;
+}
+
+.bravoSection {
+  padding: 30px 40px;
+  /* background-color: #e5e5e5; */
+  line-height: 32px;
+}
+
+.bravoSection h1 {
+  font-size: 32px;
+  font-weight: 100;
+}
+
+.bravoSection h5 {
+  font-size: 22px;
+}
+
+.bravoSection h6 {
+  font-size: 16px;
+  opacity: 0.4;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.bravo-1 img.w100 {
+  width: 100%;
+}
+
+.review-card {
+  background-image: url('/assets/images/testimonals/Card.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 350px;
+  background-position: center;
+  width: 865px;
+  position: relative;
+}
+
+.Review {
+  background: #e5e5e5;
+  display: flex;
+  justify-content: space-evenly;
+  background-repeat: no-repeat;
+}
+
+.userReview {
+  padding: 75px;
+  text-align: center;
+  line-height: 28px;
+}
+
+.userReview h6,
+.userReview h5 {
+  margin-top: 10px;
+}
+
+.userReview span {
+  color: #7f7f7f;
+}
+
+.logo-user {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+  transform: translate(0, -264px);
+}
+
+.testimonal-footer {
+  background: #e5e5e5;
+  padding: 30px 40px;
+}
+
+.fontW-100 {
+  font-weight: 100;
+}
+
+.accordion {
+  background-color: #eee;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+}
+.active,
+.accordion:hover {
+  background-color: #ccc;
+}
+button.accordion.active:after {
+  content: '\2212';
+}
+button.accordion:after {
+  content: '\002B';
+  color: #777;
+  font-weight: bold;
+  float: right;
+  margin-left: 5px;
+}
+.panel {
+  padding: 0 18px;
+  display: none;
+  background-color: white;
+  overflow: hidden;
 }
