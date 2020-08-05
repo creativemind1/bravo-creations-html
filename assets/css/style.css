@@ -73,9 +73,6 @@ h3 i {
   vertical-align: middle;
   padding-right: 10px;
 }
-p {
-  font-size: 18px;
-}
 .cursor {
   cursor: pointer;
 }
@@ -267,6 +264,10 @@ p {
   background-color: #cda870;
   border-radius: 50px;
   padding: 10px;
+  border: 0;
+  color: #fff;
+  font-size: 18px;
+  font-family: PlayfairDisplay-Regular;
 }
 .explore img {
   width: 90px;
@@ -617,7 +618,8 @@ p {
   color: #fff;
 }
 
-.footer-1 .container a {
+.footer-1 .container a,
+.footer-2 .container a {
   color: #000;
 }
 
@@ -817,34 +819,131 @@ p {
 }
 
 .accordion {
-  background-color: #eee;
+  background-color: #fff;
   color: #444;
   cursor: pointer;
-  padding: 18px;
+  padding: 25px;
   width: 100%;
   border: none;
   text-align: left;
   outline: none;
-  font-size: 15px;
+  font-size: 20px;
   transition: 0.4s;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+  font-family: PlayfairDisplay-Regular;
 }
-.active,
-.accordion:hover {
-  background-color: #ccc;
-}
+
 button.accordion.active:after {
   content: '\2212';
+  color: #f76163;
+  font-size: 22px;
 }
 button.accordion:after {
   content: '\002B';
-  color: #777;
   font-weight: bold;
   float: right;
   margin-left: 5px;
+  font-size: 22px;
 }
 .panel {
-  padding: 0 18px;
+  padding: 25px;
   display: none;
   background-color: white;
   overflow: hidden;
+  border-top: 1px solid #f0f4f3;
+  box-shadow: 0px 5px 40px rgba(0, 0, 0, 0.05);
+  color: #7f7f7f;
+}
+
+.panel p {
+  font-size: 14px;
+}
+
+.faq-section {
+  width: 900px;
+  margin: auto;
+}
+
+.faq-main {
+  background: #e5e5e5;
+  padding: 50px 0 80px 0;
+}
+
+.faq-section h2 {
+  font-weight: 100;
+  margin: 40px 0 20px;
+  line-height: 20px;
+}
+
+.footer-2 {
+  background: #fff;
+  padding: 20px 30px;
+}
+/* Lato-Regular */
+.accordion span {
+  font-family: PlayfairDisplay-Regular;
+  font-size: 14px;
+  margin-right: 20px;
+}
+
+.map {
+  background: #fff;
+  line-height: 20px;
+  padding: 30px 0px 0;
+  width: 1100px;
+  height: 450px;
+}
+
+.map a {
+  border-bottom: 1px dashed #000000;
+  font-size: 16px;
+  font-weight: 100;
+  margin: 10px 24px;
+}
+
+.map h6 {
+  color: #000000;
+  opacity: 0.7;
+  font-weight: 100;
+  margin: 0px 24px 0px;
+}
+.map iframe {
+  padding: 20px;
+}
+
+.contact-us {
+  background: #fff;
+  width: 330px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  margin-bottom: 20px;
+}
+
+.contact-main {
+  display: flex;
+  justify-content: space-around;
+  padding: 0px 0 20px;
+  background:#e5e5e5;
+  height: 500px;
+}
+
+.contact-us input,
+.contact-us textarea {
+  border: 0;
+  border-bottom: 1px solid #cccccc;
+  padding: 30px 0 10px;
+  color: #999999;
+font-family: PlayfairDisplay-Regular;
+}
+
+.contact-us h4{
+  font-size: 18px;
+  font-weight: 100;
+  text-align: center;
+}
+
+.contact-us button{
+  margin: 36px 0 0px;
 }

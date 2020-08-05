@@ -14,7 +14,7 @@
 <body>
     <div class="restoration-main gallery-main">
         <div class="main-section">
-            <header class="flex1">
+            <header class="flex2">
                 <div class="container">
                     <div class="box">
                         <a href="javascript:void(0);" class="menu" onclick="openNav()"> ☰Menu</a>
@@ -41,27 +41,78 @@
             <div class="container">
                 <h1 class="main-heading">F.A.Q</h1>
             </div>
-<div>
-    <div>
-        <h2>Accordion</h2>
+            <div class="faq-main">
+            <div class="faq-section">
+                <div>
+                    <h2>Account</h2>
+                    <button class="accordion"><span>01</span> What are the benefits of having a vivaia account?
+                    </button>
+                    <div class="panel">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                            laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    </div>
 
-<button class="accordion">Section 1</button>
-<div class="panel">
-  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-</div>
+                    <button class="accordion"><span>02</span>How do I register?
+                    </button>
+                    <div class="panel">
+                        <p>Navigate to the ‘Account’ page and click ‘Create Account.’ Then, fill in your Name and Email
+                            as required. Please make sure that your password is at least 6 characters in length.</p>
+                    </div>
 
-<button class="accordion">Section 2</button>
-<div class="panel">
-  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-</div>
+                    <button class="accordion"><span>03</span>I forgot my password, what should I do?</button>
+                    <div class="panel">
+                        <p></p>
+                    </div>
+                </div>
+                <div>
+                    <h2>Orders
+                    </h2>
+                    <button class="accordion"><span>04</span> How do I track my order?
+                    </button>
+                    <div class="panel">
+                        <p></p>
+                    </div>
 
-<button class="accordion">Section 3</button>
-<div class="panel">
-  <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-</div>
-    </div>
-</div>
-            <footer class="footer-1 galleryFooter">
+                    <button class="accordion"><span>05</span>Can I cancel or change my order?
+                    </button>
+                    <div class="panel">
+                        <p></p>
+                    </div>
+
+                    <button class="accordion"><span>06</span>I forgot my password, what should I do?</button>
+                    <div class="panel">
+                        <p></p>
+                    </div>
+                </div>
+                <div>
+                    <h2>Payment
+                    </h2>
+                    <button class="accordion"><span>07</span> What payment methods can I use with my order?
+                    </button>
+                    <div class="panel">
+                        <p></p>
+                    </div>
+
+                    <button class="accordion"><span>08</span>Is it safe to purchase items on vivaia.com?
+                    </button>
+                    <div class="panel">
+                        <p></p>
+                    </div>
+                    <button class="accordion"><span>09</span>When will I be charged?
+                    </button>
+                    <div class="panel">
+                        <p></p>
+                    </div>
+
+                    <button class="accordion"><span>10</span>I forgot my password, what should I do?</button>
+                    <div class="panel">
+                        <p></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+            <footer class="footer-2">
                 <div class="container">
                     <div class="box"><a href="" class="phoneNumber">+78 066 317 70 04</a></div>
                     <div class="box"><a href="" class="arrowBtn"><span class="icon-up ">
@@ -113,23 +164,23 @@
                 prevEl: '.icon-back',
             },
         });</script>
-        <script>
-            var acc = document.getElementsByClassName("accordion");
-            var i;
-            
-            for (i = 0; i < acc.length; i++) {
-              acc[i].addEventListener("click", function() {
+    <script>
+        var acc = document.getElementsByClassName("accordion");
+        var i;
+
+        for (i = 0; i < acc.length; i++) {
+            acc[i].addEventListener("click", function () {
                 this.classList.toggle("active");
                 var panel = this.nextElementSibling;
                 if (panel.style.display === "block") {
-                  panel.style.display = "none";
+                    panel.style.display = "none";
                 } else {
-                  panel.style.display = "block";
+                    panel.style.display = "block";
                 }
-              });
-            }
-            </script>
-        
+            });
+        }
+    </script>
+
 </body>
 
 </html>
