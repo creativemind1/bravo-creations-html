@@ -241,6 +241,7 @@ h3 i {
   height: 100%;
   display: flex;
   flex: 1;
+  position: relative;
 }
 .home-bg {
   position: absolute;
@@ -290,6 +291,11 @@ h3 i {
 .box a {
   color: #fff;
 }
+.menu {
+  position: relative;
+  z-index: 2;
+}
+
 .menu,
 .phoneNumber {
   margin-right: auto;
@@ -636,7 +642,7 @@ h3 i {
 
 .bannerBottomLogo {
   position: absolute;
-  top: -32px;
+  top: -31px;
 }
 
 .bannerIcon {
@@ -676,9 +682,13 @@ h3 i {
   padding: 40px 20px 0px;
 }
 
-.aboutUs-section {
+.new-section {
+  background: #f6f6f6;
+  padding: 100px 40px;
+}
+
+.aboutUs-section{
   background: #fff;
-  margin: 90px 40px;
 }
 
 .mainAboutUs {
@@ -925,7 +935,7 @@ button.accordion:after {
   display: flex;
   justify-content: space-around;
   padding: 0px 0 20px;
-  background:#e5e5e5;
+  background: #e5e5e5;
   height: 500px;
 }
 
@@ -935,7 +945,7 @@ button.accordion:after {
   border-bottom: 1px solid #cccccc;
   padding: 30px 0 10px;
   color: #999999;
-font-family: PlayfairDisplay-Regular;
+  font-family: PlayfairDisplay-Regular;
 }
 
 .contact-us h4{
@@ -946,4 +956,45 @@ font-family: PlayfairDisplay-Regular;
 
 .contact-us button{
   margin: 36px 0 0px;
+}
+
+.production-sideBar {
+  width: 508px;
+  bottom: 0;
+  background: #000;
+  height: 100vh;
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  overflow: scroll;
+}
+
+.side-bar {
+  color: #ffffff;
+  opacity: 0.7;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+}
+
+.logo-num {
+  position: relative;
+  width: 75px;
+  height: 75px;
+  left: -35px;
+}
+
+.num {
+  position: absolute;
+  bottom: 5px;
+  left: 0;
+  right: -6px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.side-bar > span {
+  padding: 50px 34px;
 }
