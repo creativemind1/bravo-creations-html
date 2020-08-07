@@ -243,6 +243,17 @@ h3 i {
   flex: 1;
   position: relative;
 }
+
+.home-main header,
+.home-main footer {
+  flex: 0.1;
+}
+
+.home-main .home-body {
+  flex: 0.8;
+  align-items: center;
+}
+
 .home-bg {
   position: absolute;
   height: 100vh;
@@ -255,7 +266,7 @@ h3 i {
 }
 
 .logo {
-  background-image: url('../images/home/logo.png');
+  background-image: url("../images/home/logo.png");
   background-repeat: no-repeat;
   width: 79px;
   height: 80px;
@@ -291,6 +302,28 @@ h3 i {
 .box a {
   color: #fff;
 }
+
+.box a.menu {
+  position: relative;
+  padding-left: 48px;
+  font-size: 16px;
+}
+
+.box a.menu:before,
+.box a.menu:after {
+  content: "";
+  width: 40px;
+  height: 2px;
+  background: #fff;
+  position: absolute;
+  left: 0;
+  top: 8px;
+}
+
+.box a.menu:after {
+  top: 16px;
+}
+
 .menu {
   position: relative;
   z-index: 2;
@@ -450,13 +483,18 @@ h3 i {
   display: block;
   transition: 0.3s;
   line-height: 4rem;
+  transition: 1s;
+  -webkit-transition: 1s;
+  -moz-transition: 1s;
 }
+
 .sidepanel a:hover,
 .restoration-main .box .sidepanel a:hover {
   color: #cda870;
   text-decoration: underline;
   font-family: PlayfairDisplay-Italic;
 }
+
 .sidepanel .closebtn {
   position: absolute;
   top: 0;
@@ -642,12 +680,12 @@ h3 i {
 
 .bannerBottomLogo {
   position: absolute;
-  top: -31px;
+  top: -91px;
 }
 
 .bannerIcon {
   position: absolute;
-  top: 10px;
+  top: -50px;
   color: black;
 }
 
@@ -687,12 +725,13 @@ h3 i {
   padding: 100px 40px;
 }
 
-.aboutUs-section{
+.aboutUs-section {
   background: #fff;
 }
 
 .mainAboutUs {
   background: #f6f6f6;
+  position: relative;
 }
 
 .galleryImages {
@@ -778,7 +817,7 @@ h3 i {
 }
 
 .review-card {
-  background-image: url('/assets/images/testimonals/Card.png');
+  background-image: url("/assets/images/testimonals/Card.png");
   background-repeat: no-repeat;
   background-size: cover;
   height: 350px;
@@ -844,12 +883,12 @@ h3 i {
 }
 
 button.accordion.active:after {
-  content: '\2212';
+  content: "\2212";
   color: #f76163;
   font-size: 22px;
 }
 button.accordion:after {
-  content: '\002B';
+  content: "\002B";
   font-weight: bold;
   float: right;
   margin-left: 5px;
@@ -948,13 +987,13 @@ button.accordion:after {
   font-family: PlayfairDisplay-Regular;
 }
 
-.contact-us h4{
+.contact-us h4 {
   font-size: 18px;
   font-weight: 100;
   text-align: center;
 }
 
-.contact-us button{
+.contact-us button {
   margin: 36px 0 0px;
 }
 
