@@ -8,6 +8,7 @@
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <link rel="stylesheet" type="text/css" href="./assets/css/style.css">
     <link rel="stylesheet" type="text/css" href="./assets/icons/style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
     <title>Brawo Creations</title>
 </head>
 
@@ -15,7 +16,7 @@
     <div class="restoration-main gallery-main">
         <div class="main-section">
             <header>
-                <div class="container">
+                <div class="container container-1">
                     <div class="box">
                         <a href="javascript:void(0);" class="menu" onclick="openNav()"> Menu</a>
                         <div id="mySidepanel" class="sidepanel">
@@ -44,44 +45,60 @@
                 <h1 class="main-heading">Testimonials </h1>
             </div>
             <div class="Review">
-                <div class="review-card">
-                    <div class="userReview">
-                        <h1 class="fontW-100">Alan Persons</h1>
-                        <h5>Art-Director </h5>
-                        <span>If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything
-                            embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet
-                            tend
-                            to repeat predefined chunks as necessary, making this the first true generator on the
-                            Internet.
-                            It uses a dictionary of over 200 Latin words, combined with a handful of model sentence
-                            structures, to generate Lorem Ipsum which looks reasonable. The generated Lorem Ipsum is
-                            therefore always free from repetition, injected humour, or non-characteristic words etc.
-                        </span>
-                        <h6>24.04.2020</h6>
+                <div id="swiper-container" class="swiper-container">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide review-card">
+                                <div class="userReview">
+                                    <h1 class="fontW-100">Alan Persons</h1>
+                                    <h5>Art-Director </h5>
+                                    <span>If you are going to use a passage of Lorem Ipsum, you need to be sure there
+                                        isn't anything
+                                        embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the
+                                        Internet
+                                        tend
+                                        to repeat predefined chunks as necessary, making this the first true generator
+                                        on the
+                                        Internet.
+                                        It uses a dictionary of over 200 Latin words, combined with a handful of model
+                                        sentence
+                                        structures, to generate Lorem Ipsum which looks reasonable. The generated Lorem
+                                        Ipsum is
+                                        therefore always free from repetition, injected humour, or non-characteristic
+                                        words etc.
+                                    </span>
+                                    <h6>24.04.2020</h6>
+                                </div>
+                                <img src="./assets/images/testimonals/logo.png" alt="Home" class="logo-user" />
+                        </div>
+                        <div class="swiper-slide review-card">
+                                <div class="userReview">
+                                    <h1 class="fontW-100">Alan Persons</h1>
+                                    <h5>Art-Director </h5>
+                                    <span>If you are going to use a passage of Lorem Ipsum, you need to be sure there
+                                        isn't anything
+                                        embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the
+                                        Internet tend
+                                        to repeat predefined chunks as necessary, making this the first true generator
+                                        on the Internet.
+                                        It uses a dictionary of over 200 Latin words, combined with a handful of model
+                                        sentence
+                                        structures, to generate Lorem Ipsum which looks reasonable. The generated Lorem
+                                        Ipsum is
+                                        therefore always free from repetition, injected humour, or non-characteristic
+                                        words etc. </span>
+                                    <h6>24.04.2020</h6>
+                                </div>
+                                <img src="./assets/images/testimonals/logo.png" alt="Home" class="logo-user" />
+                        </div>
                     </div>
-                    <img src="./assets/images/testimonals/logo.png" alt="Home" class="logo-user" />
                 </div>
-                <div class="review-card">
-                    <div class="userReview">
-                    <h1 class="fontW-100">Alan Persons</h1>
-                    <h5>Art-Director </h5>
-                    <span>If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything
-                        embarrassing hidden in the middle of text. All the Lorem Ipsum generators on the Internet tend
-                        to repeat predefined chunks as necessary, making this the first true generator on the Internet.
-                        It uses a dictionary of over 200 Latin words, combined with a handful of model sentence
-                        structures, to generate Lorem Ipsum which looks reasonable. The generated Lorem Ipsum is
-                        therefore always free from repetition, injected humour, or non-characteristic words etc. </span>
-                        <h6>24.04.2020</h6>
-                </div>
-                <img src="./assets/images/testimonals/logo.png" alt="Home" class="logo-user" />
-            </div>
             </div>
             <footer class="testimonal-footer galleryFooter">
                 <div class="container">
                     <div class="box"><a href="" class="phoneNumber">+78 066 317 70 04</a></div>
                     <div class="box"><a href="" class="arrowBtn1"><span class="icon-back ">
-                    </span>
-                    <span class="icon-arrow"></span></a></div>
+                            </span>
+                            <span class="icon-arrow"></span></a></div>
                     <div class="box">
                         <ul class="social-media1 register">
                             <li><a href="#">
@@ -103,7 +120,27 @@
 
     </div>
 
+    <!-- Swiper JS -->
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 
+    <!-- Initialize Swiper -->
+    <script>
+        var swiper = new Swiper('#swiper-container', {
+            slidesPerView: 2,
+            spaceBetween: 20,
+            slidesPerGroup: 3,
+            loop: false,
+            loopFillGroupWithBlank: true,
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.icon-arrow',
+                prevEl: '.icon-back',
+            },
+        });
+    </script>
 
 
 
