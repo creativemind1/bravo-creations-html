@@ -1,10 +1,10 @@
 @font-face {
   font-family: 'icomoon';
-  src:  url('fonts/icomoon.eot?4m7yqt');
-  src:  url('fonts/icomoon.eot?4m7yqt#iefix') format('embedded-opentype'),
-    url('fonts/icomoon.ttf?4m7yqt') format('truetype'),
-    url('fonts/icomoon.woff?4m7yqt') format('woff'),
-    url('fonts/icomoon.svg?4m7yqt#icomoon') format('svg');
+  src:  url('fonts/icomoon.eot?6ibfvw');
+  src:  url('fonts/icomoon.eot?6ibfvw#iefix') format('embedded-opentype'),
+    url('fonts/icomoon.ttf?6ibfvw') format('truetype'),
+    url('fonts/icomoon.woff?6ibfvw') format('woff'),
+    url('fonts/icomoon.svg?6ibfvw#icomoon') format('svg');
   font-weight: normal;
   font-style: normal;
   font-display: block;
@@ -25,6 +25,30 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+.icon-ask-us:before {
+  content: "\e909";
+}
+.icon-manufacturing:before {
+  content: "\e90a";
+}
+.icon-engraving:before {
+  content: "\e90c";
+}
+.icon-stone:before {
+  content: "\e90d";
+}
+.icon-mold:before {
+  content: "\e90e";
+}
+.icon-cad:before {
+  content: "\e90f";
+}
+.icon-wax:before {
+  content: "\e910";
+}
+.icon-custom-design:before {
+  content: "\ea19";
+}
 .icon-down:before {
   content: "\e907";
 }

@@ -14,8 +14,18 @@
 
 <body>
     <div class="home-main">
-        <img src="./assets/images/about-us/About-Us.png" alt="Home" class="home-bg" />
-
+        <div  id="about-main" class="swiper-container">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"> <img src="./assets/images/about-us/About-Us.png" alt="Notebook"
+                    style="width:100%;"></div>
+                <div class="swiper-slide">
+                    <img src="./assets/images/restoration/restore-home.png" alt="Home" class="home-bg" />
+                </div>
+                <div class="swiper-slide">
+                    <img src="./assets/images/home/home_bg.png" alt="Home" class="home-bg" />
+                </div>
+            </div>
+        </div>
         <div class="main-section">
             <header>
                 <div class="container">
@@ -46,9 +56,9 @@
             </header>
 
             <section class="aboutUs-body">
-                <div class="box"><a href="" class="arrowBtn"><span class="icon-back ">
+                <div class="box"><a href="" class="arrowBtn"><span class="icon-back  about-home-back">
                         </span>
-                        <span class="icon-arrow"></span></a></div>
+                        <span class="icon-arrow about-home-arrow"></span></a></div>
                 <div class="heading">
                     <h1>
                         About <i>Us</i>
@@ -210,9 +220,9 @@
                 </div>
             </div>
         </div>
-        <div class="box arrow-box"><a href="" class="arrowBtn1"><span class="icon-back ">
+        <div class="box arrow-box"><a href="" class="arrowBtn1"><span class="icon-back job-back ">
                 </span>
-                <span class="icon-arrow"></span></a></div>
+                <span class="icon-arrow job-arrow"></span></a></div>
     </div>
     <div class="restoration-3">
         <div class="restoration-4">
@@ -278,11 +288,28 @@
                 clickable: true,
             },
             navigation: {
-                nextEl: '.icon-arrow',
-                prevEl: '.icon-back',
+                nextEl: '.job-arrow',
+                prevEl: '.job-back',
             },
         });
     </script>
+    
+<!-- AboutUs-Main  -->
+    <script>
+        var swiper = new Swiper('#about-main', {
+            spaceBetween: 10,
+            effect: 'fade',
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.about-home-arrow',
+                prevEl: '.about-home-back',
+            },
+        });
+    </script>
+
 
                   <!-- Instagram -->
         <script>
@@ -297,8 +324,8 @@
                     clickable: true,
                 },
                 navigation: {
-                    nextEl: '.icon-arrow',
-                    prevEl: '.icon-back',
+                    nextEl: '.instagram-next',
+                    prevEl: '.instagram-prev',
                 },
             });
         </script>
@@ -316,8 +343,8 @@
                 clickable: true,
             },
             navigation: {
-                nextEl: '.icon-arrow',
-                prevEl: '.icon-back',
+                nextEl: '.about-next',
+                prevEl: '.about-prev',
             },
         });
     </script>

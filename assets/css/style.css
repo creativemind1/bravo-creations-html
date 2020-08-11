@@ -80,7 +80,7 @@ h3 i {
   position: relative;
 }
 
-.home-main{
+.home-main {
   position: relative;
   max-width: 100%;
 }
@@ -99,14 +99,18 @@ h3 i {
   z-index: 1;
 }
 
-.arrowBtn span.icon-back.swiper-button-disabled,.arrowBtn1 span.icon-back.swiper-button-disabled{
+.arrowBtn span.icon-back.swiper-button-disabled,
+.arrowBtn1 span.icon-back.swiper-button-disabled {
   background: #000;
   opacity: 0.4;
   cursor: not-allowed;
   color: #fff;
 }
 
-.arrowBtn span.icon-back:focus,.arrowBtn span.icon-arrow:focus,.arrowBtn1 span.icon-back:focus,.arrowBtn1 span.icon-arrow:focus{
+.arrowBtn span.icon-back:focus,
+.arrowBtn span.icon-arrow:focus,
+.arrowBtn1 span.icon-back:focus,
+.arrowBtn1 span.icon-arrow:focus{
   border: none;
   outline: none;
 }
@@ -243,25 +247,27 @@ h3 i {
   font-size: 1.563rem;
 }
 
-.box2 h1{
+.box2 h1 {
   font-weight: 100;
 }
 
-.restorationTitle h1,.restorationOrder h1,.aboutUs-text h1 {
+.restorationTitle h1,
+.restorationOrder h1,
+.aboutUs-text h1 {
   font-weight: 100;
   font-size: 2.25rem;
 }
 
-.aboutUs-text{
+.aboutUs-text {
   text-align: center;
   padding: 20px 0;
 }
 
-.restorationOrder h1{
+.restorationOrder h1 {
   width: 900px;
 }
 
-.restorationTitle p{
+.restorationTitle p {
   font-size: 1rem;
   color: #000000;
   opacity: 0.7;
@@ -417,7 +423,8 @@ h3 i {
   background-color: #000;
 }
 
-.arrowBtn span[class*='icon-arrow'],.arrowBtn1 span[class*='icon-arrow']{
+.arrowBtn span[class*='icon-arrow'],
+.arrowBtn1 span[class*='icon-arrow'] {
   margin-left: 10px;
 }
 
@@ -565,7 +572,6 @@ h3 i {
   flex: 0.25;
 }
 
-
 .restoration-2 .Image {
   flex: 0.8;
 }
@@ -574,7 +580,6 @@ h3 i {
   width: 506px;
   height: 506px;
 } */
-
 
 .restoration-3 img {
   width: 100%;
@@ -591,7 +596,6 @@ h3 i {
   display: flex;
   justify-content: space-between;
 }
-
 
 .restoration-4 {
   padding: 100px 40px 40px;
@@ -627,15 +631,18 @@ h3 i {
 .bannerBottomLogo {
   position: absolute;
   top: -91px;
+  z-index: 1;
 }
 
 .bannerIcon {
   position: absolute;
   top: -50px;
   color: black;
+  z-index: 1;
 }
 
-.mission,.job {
+.mission,
+.job {
   text-align: center;
   padding: 50px;
 }
@@ -645,7 +652,7 @@ h3 i {
   font-size: 1.25rem;
 }
 
-.job p{
+.job p {
   font-size: 1rem;
   color: #000000;
   opacity: 0.7;
@@ -653,7 +660,8 @@ h3 i {
   width: 510px;
 }
 
-.mission h1,.job h1 {
+.mission h1,
+.job h1 {
   font-size: 2.375rem;
   font-weight: 100;
 }
@@ -676,7 +684,7 @@ h3 i {
   width: 100%;
 }
 
-.expertImages .card img{
+.expertImages .card img {
   width: 100%;
 }
 
@@ -798,8 +806,7 @@ h3 i {
   padding: 0 10px;
 }
 
-
-.Review {
+.review {
   background: #e5e5e5;
   display: flex;
   justify-content: space-evenly;
@@ -1035,7 +1042,8 @@ button.accordion:after {
   padding: 20px 20px 100px;
 }
 
-.gallery-1 img,.aboutUs-section img {
+.gallery-1 img,
+.aboutUs-section img {
   width: 50%;
 }
 
@@ -1059,12 +1067,11 @@ button.accordion:after {
   padding: 0 10px;
 }
 
-.arrow-box{
+.arrow-box {
   padding: 20px 0 100px;
 }
 
-
-.restorationImage{
+.restorationImage {
   flex: 0.5;
   justify-content: space-around;
 }
@@ -1073,6 +1080,37 @@ button.accordion:after {
   background: #f6f6f6;
 }
 
-.w50{
-  width: 100%!important;
+.w50 {
+  width: 100% !important;
+}
+
+.ourr-S {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.services {
+  position: relative;
+  width: 242px;
+  height: 242px;
+  background: #fff;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.services p {
+  font-size: 20px;
+  position: absolute;
+  bottom: 62px;
+  text-align: center;
+}
+
+.services i{
+  position: absolute;
+  top: 34px;
+  font-size: 100px;
 }
