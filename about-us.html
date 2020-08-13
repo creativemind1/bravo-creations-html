@@ -17,7 +17,7 @@
         <div  id="about-main" class="swiper-container">
             <div class="swiper-wrapper">
                 <div class="swiper-slide"> <img src="./assets/images/about-us/About-Us.png" alt="Notebook"
-                    style="width:100%;"></div>
+                        style="width:100%;"></div>
                 <div class="swiper-slide">
                     <img src="./assets/images/restoration/restore-home.png" alt="Home" class="home-bg" />
                 </div>
@@ -143,13 +143,17 @@
         <div class="restorationImage">
             <div id="restorationImage" class="swiper-container">
                 <div class="swiper-wrapper">
-                    <div class="swiper-slide w50"> <img src="./assets/images/restoration/restoration-ring.png" alt="Home">
+                    <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-ring.png" alt="Home">
+                    </div>
+                    <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-ring.png" alt="Home">
+                    </div>
+                    <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-slide2.png" alt="Home">
                     </div>
                 </div>
             </div>
-            <div class="box arrow-box"><a href="" class="arrowBtn1"><span class="icon-back ">
-            </span>
-            <span class="icon-arrow"></span></a></div>
+            <div class="box arrow-box"><a href="" class="arrowBtn1"><span class="icon-back about-prev">
+                    </span>
+                    <span class="icon-arrow about-next"></span></a></div>
         </div>
     </div>
     <div>
@@ -275,7 +279,7 @@
     <!-- Swiper JS -->
     <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 
-    <!-- Initialize Swiper -->
+    <!-- Job Swiper -->
     <script>
         var swiper = new Swiper('#swiper-container', {
             slidesPerView: 4,
@@ -293,8 +297,8 @@
             },
         });
     </script>
-    
-<!-- AboutUs-Main  -->
+
+    <!-- AboutUs-Main  Swiper-->
     <script>
         var swiper = new Swiper('#about-main', {
             spaceBetween: 10,
@@ -311,33 +315,30 @@
     </script>
 
 
-                  <!-- Instagram -->
-        <script>
-            var swiper = new Swiper('#bottomImages', {
-                slidesPerView: 4,
-                spaceBetween: 20,
-                slidesPerGroup: 3,
-                loop: false,
-                loopFillGroupWithBlank: true,
-                pagination: {
-                    el: '.swiper-pagination',
-                    clickable: true,
-                },
-                navigation: {
-                    nextEl: '.instagram-next',
-                    prevEl: '.instagram-prev',
-                },
-            });
-        </script>
-
-        <!-- About Us Section -->
-        <script>
-        var swiper = new Swiper('#restorationImage', {
-            slidesPerView: 3,
-            spaceBetween: 10,
+    <!-- Instagram Swiper-->
+    <script>
+        var swiper = new Swiper('#bottomImages', {
+            slidesPerView: 4,
+            spaceBetween: 20,
             slidesPerGroup: 3,
             loop: false,
             loopFillGroupWithBlank: true,
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.instagram-next',
+                prevEl: '.instagram-prev',
+            },
+        });
+    </script>
+
+    <!-- About Us Section Swiper-->
+    <script>
+        var swiper = new Swiper('#restorationImage', {
+            slidesPerView: 1.5,
+            spaceBetween: 20,
             pagination: {
                 el: '.swiper-pagination',
                 clickable: true,

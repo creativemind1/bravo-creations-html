@@ -123,9 +123,9 @@
                     </div>
                 </div>
             </div>
-            <div class="box arrow-box"><a href="" class="arrowBtn1"><span class="icon-back ">
+            <div class="box arrow-box"><a href="" class="arrowBtn1"><span class="icon-back section-back">
             </span>
-            <span class="icon-arrow"></span></a></div>
+            <span class="icon-arrow section-arrow"></span></a></div>
         </div>
     </div>
     <div class="restoration-3">
@@ -142,7 +142,7 @@
                 </span>
             </div>
             <div class="bottomImages">
-                <div class="swiper-container">
+                <div id="restoration-bottom" class="swiper-container">
                     <div class="swiper-wrapper">
                         <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-slide1.png"
                                 alt="Home"/></div>
@@ -159,9 +159,9 @@
                     </div>
                 </div>
             </div>
-            <div class="box"><a href="" class="arrowBtn1"><span class="icon-back ">
+            <div class="box"><a href="" class="arrowBtn1"><span class="icon-back bottom-back ">
                     </span>
-                    <span class="icon-arrow"></span></a>
+                    <span class="icon-arrow bottom-arrow"></span></a>
             </div>
         </div>
         </div>
@@ -196,7 +196,7 @@
          <!-- Restoration Section -->
          <script>
             var swiper = new Swiper('#restorationImage', {
-                slidesPerView: 3,
+                slidesPerView: 1.5,
                 spaceBetween: 10,
                 slidesPerGroup: 3,
                 loop: false,
@@ -206,15 +206,15 @@
                     clickable: true,
                 },
                 navigation: {
-                    nextEl: '.icon-arrow',
-                    prevEl: '.icon-back',
+                    nextEl: '.section-arrow',
+                    prevEl: '.section-back',
                 },
             });
         </script>
 
-        <!-- Initialize Swiper -->
+        <!-- RestorationBottom Swiper -->
         <script>
-            var swiper = new Swiper('.swiper-container', {
+            var swiper = new Swiper('#restoration-bottom', {
               slidesPerView: 4,
               spaceBetween: 20,
               slidesPerGroup: 3,
@@ -225,8 +225,8 @@
                 clickable: true,
               },
               navigation: {
-                nextEl: '.icon-arrow',
-                prevEl: '.icon-back',
+                nextEl: '.bottom-arrow',
+                prevEl: '.bottom-back',
               },
             });
           </script>

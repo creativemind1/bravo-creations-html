@@ -110,7 +110,7 @@ h3 i {
 .arrowBtn span.icon-back:focus,
 .arrowBtn span.icon-arrow:focus,
 .arrowBtn1 span.icon-back:focus,
-.arrowBtn1 span.icon-arrow:focus{
+.arrowBtn1 span.icon-arrow:focus {
   border: none;
   outline: none;
 }
@@ -576,10 +576,9 @@ h3 i {
   flex: 0.8;
 }
 
-/* .restorationImage img {
-  width: 506px;
-  height: 506px;
-} */
+.restorationImage img {
+  width: 100%;
+}
 
 .restoration-3 img {
   width: 100%;
@@ -724,8 +723,8 @@ h3 i {
   padding: 20px 0px;
 }
 .galleryFooter {
-  /* position: absolute; */
-  top: 0;
+  position: absolute;
+  /* top: 0; */
   left: 0;
   right: 0;
   justify-content: center;
@@ -1073,7 +1072,9 @@ button.accordion:after {
 
 .restorationImage {
   flex: 0.5;
-  justify-content: space-around;
+  justify-content: space-between;
+  width: 50%;
+  height: 100%;
 }
 
 .restorationImage .swiper-slide {
@@ -1084,14 +1085,15 @@ button.accordion:after {
   width: 100% !important;
 }
 
-.ourr-S {
+.ourServices {
   display: flex;
   align-items: center;
   justify-content: space-around;
+  flex: 1;
 }
 
 .services {
-  position: relative;
+  /* position: relative; */
   width: 242px;
   height: 242px;
   background: #fff;
@@ -1102,15 +1104,77 @@ button.accordion:after {
   flex-direction: column;
 }
 
-.services p {
+.service-circle span {
   font-size: 20px;
   position: absolute;
   bottom: 62px;
   text-align: center;
 }
 
-.services i{
+.services i {
   position: absolute;
   top: 34px;
   font-size: 100px;
+}
+
+.ourServices img {
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+.services:before {
+  content: '';
+  width: 1px;
+  height: 100%;
+  background: #000;
+  position: absolute;
+}
+
+.w300 {
+  width: 300px;
+  height: 300px;
+  position: relative;
+}
+
+.hr-line {
+  position: absolute;
+  width: 950px;
+  height: ;
+  left: 52px;
+  top: 0px;
+  opacity: 0.07;
+  border: 1px solid red;
+  transform: rotate(90deg);
+}
+
+.servicesBody header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+}
+
+.servicesBody footer {
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
+
+.servicesSec {
+  position: absolute;
+}
+
+.service-circle {
+  position: absolute;
+}
+
+.restorationImage .swiper-wrapper {
+  height: auto;
+}
+
+.restorationImage .swiper-slide.swiper-slide-active {
+  width: 100%;
+}
+
+.restorationImage .swiper-container {
+  margin-left: 80px;
 }

@@ -14,7 +14,7 @@
 
 <body>
     <div class="home-main">
-        <div class="swiper-container">
+        <div id="homePage" class="swiper-container">
             <div class="swiper-wrapper">
                 <div class="swiper-slide">
                     <img src="./assets/images/home/home_bg.png" alt="Home" class="home-bg" />
@@ -70,9 +70,9 @@
             <footer class="">
                 <div class="container">
                     <div class="box"><a href="" class="phoneNumber">+78 066 317 70 04</a></div>
-                    <div class="box"><a href="" class="arrowBtn"><span class="icon-back ">
+                    <div class="box"><a href="" class="arrowBtn"><span class="icon-back  home-prev">
                             </span>
-                            <span class="icon-arrow"></span></a></div>
+                            <span class="icon-arrow home-next"></span></a></div>
                     <div class="box">
                         <ul class="social-media register">
                             <li><a href="#">
@@ -95,9 +95,9 @@
     <!-- Swiper JS -->
     <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 
-    <!-- Initialize Swiper -->
+    <!-- Home Page Swiper -->
     <script>
-        var swiper = new Swiper('.swiper-container', {
+        var swiper = new Swiper('#homePage', {
             spaceBetween: 10,
             effect: 'fade',
             pagination: {
@@ -105,8 +105,8 @@
                 clickable: true,
             },
             navigation: {
-                nextEl: '.icon-arrow',
-                prevEl: '.icon-back',
+                nextEl: '.home-next',
+                prevEl: '.home-prev',
             },
         });
     </script>
