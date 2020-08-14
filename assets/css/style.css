@@ -100,7 +100,9 @@ h3 i {
 }
 
 .arrowBtn span.icon-back.swiper-button-disabled,
-.arrowBtn1 span.icon-back.swiper-button-disabled {
+.arrowBtn1 span.icon-back.swiper-button-disabled,
+.arrowBtn span.icon-arrow.swiper-button-disabled,
+.arrowBtn1 span.icon-arrow.swiper-button-disabled {
   background: #000;
   opacity: 0.4;
   cursor: not-allowed;
@@ -1147,13 +1149,13 @@ button.accordion:after {
   transform: rotate(90deg);
 }
 
-.servicesBody header {
+.servicesBody header,.test-main header {
   position: fixed;
   width: 100%;
   top: 0;
 }
 
-.servicesBody footer {
+.servicesBody footer,.test-main footer {
   position: fixed;
   width: 100%;
   bottom: 0;

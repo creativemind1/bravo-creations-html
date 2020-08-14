@@ -119,13 +119,17 @@
         <div class="restorationImage">
             <div id="restorationImage" class="swiper-container">
                 <div class="swiper-wrapper">
-                    <div class="swiper-slide w50"> <img src="./assets/images/restoration/restoration-ring.png" alt="Home">
+                    <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-ring.png" alt="Home">
+                    </div>
+                    <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-ring.png" alt="Home">
+                    </div>
+                    <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-slide2.png" alt="Home">
                     </div>
                 </div>
             </div>
             <div class="box arrow-box"><a href="" class="arrowBtn1"><span class="icon-back section-back">
-            </span>
-            <span class="icon-arrow section-arrow"></span></a></div>
+                    </span>
+                    <span class="icon-arrow section-arrow"></span></a></div>
         </div>
     </div>
     <div class="restoration-3">
@@ -145,17 +149,17 @@
                 <div id="restoration-bottom" class="swiper-container">
                     <div class="swiper-wrapper">
                         <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-slide1.png"
-                                alt="Home"/></div>
+                                alt="Home" /></div>
                         <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-slide2.png"
-                                alt="Home"/></div>
+                                alt="Home" /></div>
                         <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-slide3.png"
-                                alt="Home"/></div>
+                                alt="Home" /></div>
                         <div class="swiper-slide"><img src="./assets/images/restoration/restoration-slide4.png"
-                                alt="Home"/></div>
-                                <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-slide1.png"
-                                    alt="Home"/></div>
-                            <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-slide2.png"
-                                    alt="Home"/></div>
+                                alt="Home" /></div>
+                        <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-slide1.png"
+                                alt="Home" /></div>
+                        <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-slide2.png"
+                                alt="Home" /></div>
                     </div>
                 </div>
             </div>
@@ -164,85 +168,80 @@
                     <span class="icon-arrow bottom-arrow"></span></a>
             </div>
         </div>
-        </div>
-        <footer class="footer-1">
-            <div class="container">
-                <div class="box"><a href="" class="phoneNumber">+78 066 317 70 04</a></div>
-                <div class="box"><a href="" class="arrowBtn"><span class="icon-up ">
-                        </span>
-                </div>
-                <div class="box">
-                    <ul class="social-media1 register">
-                        <li><a href="#">
-                                <i class="icon-email "></i> </a>
-                        </li>
-                        <li>
-                            <a href="#"><i class="icon-facebook"></i></a>
-                        </li>
-                        <li>
-                            <a href="#"><i class="icon-instagram"></i></a></li>
-                        <li>
-                            <a href="#"><i class="icon-message"></i></a></li>
-                    </ul>
-                </div>
+    </div>
+    <footer class="footer-1">
+        <div class="container">
+            <div class="box"><a href="" class="phoneNumber">+78 066 317 70 04</a></div>
+            <div class="box"><a href="" class="arrowBtn"><span class="icon-up ">
+                    </span>
             </div>
-        </footer>
+            <div class="box">
+                <ul class="social-media1 register">
+                    <li><a href="#">
+                            <i class="icon-email "></i> </a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="icon-facebook"></i></a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="icon-instagram"></i></a></li>
+                    <li>
+                        <a href="#"><i class="icon-message"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
 
 
-        <!-- Swiper JS -->
-        <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 
-
-         <!-- Restoration Section -->
-         <script>
-            var swiper = new Swiper('#restorationImage', {
-                slidesPerView: 1.5,
-                spaceBetween: 10,
-                slidesPerGroup: 3,
-                loop: false,
-                loopFillGroupWithBlank: true,
-                pagination: {
-                    el: '.swiper-pagination',
-                    clickable: true,
-                },
-                navigation: {
-                    nextEl: '.section-arrow',
-                    prevEl: '.section-back',
-                },
-            });
-        </script>
-
-        <!-- RestorationBottom Swiper -->
-        <script>
-            var swiper = new Swiper('#restoration-bottom', {
-              slidesPerView: 4,
-              spaceBetween: 20,
-              slidesPerGroup: 3,
-              loop: false,
-              loopFillGroupWithBlank: true,
-              pagination: {
+    <!-- Restoration Middle Section Swiper-->
+    <script>
+        var swiper = new Swiper('#restorationImage', {
+            slidesPerView: 1.5,
+            spaceBetween: 20,
+            pagination: {
                 el: '.swiper-pagination',
                 clickable: true,
-              },
-              navigation: {
+            },
+            navigation: {
+                nextEl: '.section-arrow',
+                prevEl: '.section-back',
+            },
+        });
+    </script>
+    <!-- RestorationBottom Swiper -->
+    <script>
+        var swiper = new Swiper('#restoration-bottom', {
+            slidesPerView: 4,
+            spaceBetween: 20,
+            slidesPerGroup: 3,
+            loop: false,
+            loopFillGroupWithBlank: true,
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
                 nextEl: '.bottom-arrow',
                 prevEl: '.bottom-back',
-              },
-            });
-          </script>
-        
-        <script>
-            function openNav() {
-                document.getElementById("mySidepanel").style.width = "28%";
-                document.getElementById("mySidepanel").style.borderRight = "1px solid #cda870";
-            }
+            },
+        });
+    </script>
 
-            function closeNav() {
-                document.getElementById("mySidepanel").style.width = "0";
-                document.getElementById("mySidepanel").style.borderRight = "none";
+    <script>
+        function openNav() {
+            document.getElementById("mySidepanel").style.width = "28%";
+            document.getElementById("mySidepanel").style.borderRight = "1px solid #cda870";
+        }
 
-            }
-        </script>
+        function closeNav() {
+            document.getElementById("mySidepanel").style.width = "0";
+            document.getElementById("mySidepanel").style.borderRight = "none";
+
+        }
+    </script>
 </body>
 
 </html>
