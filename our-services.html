@@ -8,6 +8,7 @@
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <link rel="stylesheet" type="text/css" href="./assets/css/style.css">
     <link rel="stylesheet" type="text/css" href="./assets/icons/style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
     <title>Brawo Creations</title>
 </head>
 
@@ -29,8 +30,7 @@
                                 <a href="./faq.html"><span>06</span>F.A.Q</a>
                                 <a href="./about-us.html"><span>07</span>About Us</a>
                                 <a href="./contact-us.html"><span>08</span>Contact Us</a>
-                                <a href="./restoration.html"><span>08</span>Restoration</a>
-                                <a href="./testimonals.html"><span>08</span>Testimonals</a>
+
                             </div>
                         </div>
                     </div>
@@ -45,40 +45,77 @@
             </div>
             <div class="ourServices">
                 <img src="./assets/images/our-services/ellipse.png" alt="">
-                <div class="services">
-                   <div> 
-                       <span class="service-circle"><i class="icon-stone"></i>
-                    <span>Casting</span></span>
-                </div>
-                </div>
-                <div class="services">
-                    <i class="icon-wax"></i>
-                    <p>Wax
-                        Prototype</p>
-                </div>
-                <div class="services">
-                    <i class="icon-custom-design"></i>
-                    <p>Complete Custom Design</p>
-                </div>
-                <div class="services">
-                    <i class="icon-cad"></i>
-                    <p>CAD</p>
-                </div>
-                <div class="services">
-                    <i class="icon-mold"></i>
-                    <p>Stone Setting</p>
+                <div id="servicePage" class="swiper-container">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="services">
+                                <div>
+                                    <span class="icon icon-stone">
+                                    </span>
+                                    <span>Casting</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="services">
+                                <div>
+                                    <span class="icon icon-wax"></span>
+                                    <span>Wax
+                                        Prototype</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="services">
+                                <div>
+                                    <span class="icon icon-custom-design"></span>
+                                    <span>Complete Custom Design</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="services">
+                                <div>
+                                    <span class="icon icon-cad"></span>
+                                    <span>CAD</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="services">
+                                <div>
+                                    <span class="icon icon-mold"></span>
+                                    <span>Stone Setting</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="services">
+                                <div>
+                                    <span class="icon icon-mold"></span>
+                                    <span>Stone Setting</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="services">
+                                <div>
+                                    <span class="icon icon-mold"></span>
+                                    <span>Stone Setting</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div>
-
-            </div>
-
             <footer class="testimonal-footer galleryFooter">
                 <div class="container">
-                    <div class="box"><a href="" class="phoneNumber">+78 066 317 70 04</a></div>
-                    <div class="box"><a href="" class="arrowBtn1"><span class="icon-back ">
+                    <div class="box"><a href="" class="phoneNumber">+78
+                            066 317 70 04</a></div>
+                    <div class="box"><a href="" class="arrowBtn1"><span class="icon-back service-prev">
                             </span>
-                            <span class="icon-arrow"></span></a></div>
+                            <span class="icon-arrow service-next"></span></a>
+                    </div>
                     <div class="box">
                         <ul class="social-media1 register">
                             <li><a href="#">
@@ -88,9 +125,11 @@
                                 <a href="#"><i class="icon-facebook"></i></a>
                             </li>
                             <li>
-                                <a href="#"><i class="icon-instagram"></i></a></li>
+                                <a href="#"><i class="icon-instagram"></i></a>
+                            </li>
                             <li>
-                                <a href="#"><i class="icon-message"></i></a></li>
+                                <a href="#"><i class="icon-message"></i></a>
+                            </li>
                         </ul>
                     </div>
                 </div>
@@ -100,35 +139,39 @@
 
     </div>
 
+    <!-- Swiper JS -->
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 
-
-
-
-
+    <!-- Service Page Swiper -->
+    <script>
+        var swiper = new Swiper('#servicePage', {
+            slidesPerView: 4.2,
+            spaceBetween: 30,
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.service-next',
+                prevEl: '.service-prev',
+            },
+        });
+    </script>
 
     <script>
         function openNav() {
             document.getElementById("mySidepanel").style.width = "28%";
-            document.getElementById("mySidepanel").style.borderRight = "1px solid #cda870";
+            document.getElementById("mySidepanel").style.borderRight =
+                "1px solid #cda870";
         }
 
         function closeNav() {
             document.getElementById("mySidepanel").style.width = "0";
-            document.getElementById("mySidepanel").style.borderRight = "none";
+            document.getElementById("mySidepanel").style.borderRight =
+                "none";
 
         }
     </script>
-    <script src="https://unpkg.com/swiper/swiper-bundle.min.js">
-        var swiper = new Swiper('.swiper-container', {
-            pagination: {
-                el: '.swiper-pagination',
-                type: 'progressbar',
-            },
-            navigation: {
-                nextEl: '.icon-arrow',
-                prevEl: '.icon-back',
-            },
-        });</script>
 </body>
 
 </html>

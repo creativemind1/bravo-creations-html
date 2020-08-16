@@ -14,7 +14,7 @@
 
 <body>
     <div class="restoration-main gallery-main">
-        <div class="main-section">
+        <div class="main-section test-main">
             <header>
                 <div class="container container-1">
                     <div class="box">
@@ -30,8 +30,7 @@
                                 <a href="./faq.html"><span>06</span>F.A.Q</a>
                                 <a href="./about-us.html"><span>07</span>About Us</a>
                                 <a href="./contact-us.html"><span>08</span>Contact Us</a>
-                                <a href="./restoration.html"><span>08</span>Restoration</a>
-                                <a href="./testimonals.html"><span>08</span>Testimonals</a>
+                                
                             </div>
                         </div>
                     </div>
@@ -45,7 +44,7 @@
                 <h1 class="main-heading">Testimonials </h1>
             </div>
             <div class="review">
-                <div id="swiper-container" class="swiper-container">
+                <div id="testimonal" class="swiper-container">
                     <div class="swiper-wrapper">
                         <div class="swiper-slide review-card">
                                 <div class="userReview">
@@ -93,12 +92,12 @@
                     </div>
                 </div>
             </div>
-            <footer class="testimonal-footer galleryFooter">
+            <footer class="testimonal-footer">
                 <div class="container">
                     <div class="box"><a href="" class="phoneNumber">+78 066 317 70 04</a></div>
-                    <div class="box"><a href="" class="arrowBtn1"><span class="icon-back ">
+                    <div class="box"><a href="" class="arrowBtn1"><span class="icon-back test-back">
                             </span>
-                            <span class="icon-arrow"></span></a></div>
+                            <span class="icon-arrow test-next"></span></a></div>
                     <div class="box">
                         <ul class="social-media1 register">
                             <li><a href="#">
@@ -123,21 +122,18 @@
     <!-- Swiper JS -->
     <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 
-    <!-- Initialize Swiper -->
+    <!-- Testimonal Swiper -->
     <script>
-        var swiper = new Swiper('#swiper-container', {
+        var swiper = new Swiper('#testimonal', {
             slidesPerView: 2,
             spaceBetween: 20,
-            slidesPerGroup: 3,
-            loop: false,
-            loopFillGroupWithBlank: true,
             pagination: {
                 el: '.swiper-pagination',
                 clickable: true,
             },
             navigation: {
-                nextEl: '.icon-arrow',
-                prevEl: '.icon-back',
+                nextEl: '.test-next',
+                prevEl: '.test-prev',
             },
         });
     </script>
@@ -158,17 +154,6 @@
 
         }
     </script>
-    <script src="https://unpkg.com/swiper/swiper-bundle.min.js">
-        var swiper = new Swiper('.swiper-container', {
-            pagination: {
-                el: '.swiper-pagination',
-                type: 'progressbar',
-            },
-            navigation: {
-                nextEl: '.icon-arrow',
-                prevEl: '.icon-back',
-            },
-        });</script>
 </body>
 
 </html>
