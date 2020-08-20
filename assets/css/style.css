@@ -139,7 +139,7 @@ h3 i {
 }
 
 .logo {
-  background-image: url("../images/home/logo.png");
+  background-image: url('../images/home/logo.png');
   background-repeat: no-repeat;
   width: 79px;
   height: 80px;
@@ -184,7 +184,7 @@ h3 i {
 
 .box a.menu:before,
 .box a.menu:after {
-  content: "";
+  content: '';
   width: 40px;
   height: 2px;
   background: #fff;
@@ -395,8 +395,8 @@ h3 i {
   border: 1px solid #d9d9d9;
   transition: 0.5s;
 }
-.social-media i[class*="icon-email"],
-.social-media1 i[class*="icon-email"] {
+.social-media i[class*='icon-email'],
+.social-media1 i[class*='icon-email'] {
   font-size: 1.063rem;
 }
 
@@ -425,8 +425,8 @@ h3 i {
   background-color: #000;
 }
 
-.arrowBtn span[class*="icon-arrow"],
-.arrowBtn1 span[class*="icon-arrow"] {
+.arrowBtn span[class*='icon-arrow'],
+.arrowBtn1 span[class*='icon-arrow'] {
   margin-left: 10px;
 }
 
@@ -798,7 +798,7 @@ h3 i {
 }
 
 .review-card {
-  background-image: url("../images/testimonals/Card.png");
+  background-image: url('../images/testimonals/Card.png');
   background-repeat: no-repeat;
   background-size: cover;
   height: 350px;
@@ -865,12 +865,12 @@ h3 i {
 }
 
 button.accordion.active:after {
-  content: "\2212";
+  content: '\2212';
   color: #f76163;
   font-size: 1.375rem;
 }
 button.accordion:after {
-  content: "\002B";
+  content: '\002B';
   font-weight: bold;
   float: right;
   margin-left: 5px;
@@ -1094,12 +1094,12 @@ button.accordion:after {
 
 .ourServices > img {
   position: absolute;
-  top: 3px;
+  top: -28px;
   width: 100%;
 }
 
 .ourServices .swiper-slide::before {
-  content: "";
+  content: '';
   width: 1px;
   height: 100%;
   background: #000;
@@ -1183,30 +1183,45 @@ button.accordion:after {
   transform: translateY(-50%);
 }
 
-.servicesBody .main-section {
+.servicesBody .main-section,
+.test-main .main-section {
   width: 100%;
 }
 
-.servicesBody .container .box {
+.servicesBody .container .box,
+.test-main .container .box {
   position: relative;
   z-index: 2;
 }
 
-.ourServices .swiper-slide:nth-child(1) .services {
+.ourServices .swiper-slide .services::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 100%;
+  background: #cda870;
+  position: relative;
+}
+
+.servicesBody .swiper-slide .services {
+  opacity: 0.4;
+  background: transparent;
+  position: absolute;
   top: 41%;
 }
-.ourServices .swiper-slide:nth-child(2) .services {
+
+.servicesBody .swiper-slide.swiper-slide-prev .services,
+.servicesBody .swiper-slide.swiper-slide-next .services {
+  opacity: 0.4;
+  background: transparent;
+  position: absolute;
   top: 50.5%;
+  transition: 1s ease-out;
 }
 
-.ourServices .swiper-slide:nth-child(3) .services {
-  top: 57%;
-}
-
-.ourServices .swiper-slide:nth-child(4) .services {
-  top: 49.5%;
-}
-
-.ourServices .swiper-slide:nth-child(5) .services {
-  top: 37%;
+.servicesBody .swiper-slide-active .services {
+  opacity: 1;
+  position: absolute;
+  top: 65%;
+  transition: 1s ease-in;
 }
