@@ -801,9 +801,7 @@ h3 i {
   background-image: url('../images/testimonals/Card.png');
   background-repeat: no-repeat;
   background-size: cover;
-  height: 350px;
   background-position: center;
-  /* width: 48%; */
   position: relative;
   padding: 0 10px;
 }
@@ -813,10 +811,11 @@ h3 i {
   display: flex;
   justify-content: space-evenly;
   background-repeat: no-repeat;
+  flex: 1;
 }
 
 .userReview {
-  padding: 75px;
+  padding: 67px 37px 0;
   text-align: center;
   line-height: 28px;
 }
@@ -832,12 +831,11 @@ h3 i {
 
 .logo-user {
   position: absolute;
-  top: 50%;
+  top: 0;
   left: 0;
   right: 0;
   bottom: 0;
-  margin: auto;
-  transform: translate(0, -264px);
+  margin: 21% auto;
 }
 
 .testimonal-footer {
@@ -1122,7 +1120,7 @@ button.accordion:after {
   bottom: 0;
 }
 
-.servicesSec {
+.servicesSec,.test-Sec {
   position: absolute;
   top: 87px;
   left: 0;
@@ -1224,4 +1222,8 @@ button.accordion:after {
   position: absolute;
   top: 65%;
   transition: 1s ease-in;
+}
+
+.test-main .swiper-wrapper{
+  top: 60px;
 }
