@@ -139,7 +139,7 @@ h3 i {
 }
 
 .logo {
-  background-image: url('../images/home/logo.png');
+  background-image: url("../images/home/logo.png");
   background-repeat: no-repeat;
   width: 79px;
   height: 80px;
@@ -184,7 +184,7 @@ h3 i {
 
 .box a.menu:before,
 .box a.menu:after {
-  content: '';
+  content: "";
   width: 40px;
   height: 2px;
   background: #fff;
@@ -395,8 +395,8 @@ h3 i {
   border: 1px solid #d9d9d9;
   transition: 0.5s;
 }
-.social-media i[class*='icon-email'],
-.social-media1 i[class*='icon-email'] {
+.social-media i[class*="icon-email"],
+.social-media1 i[class*="icon-email"] {
   font-size: 1.063rem;
 }
 
@@ -425,8 +425,8 @@ h3 i {
   background-color: #000;
 }
 
-.arrowBtn span[class*='icon-arrow'],
-.arrowBtn1 span[class*='icon-arrow'] {
+.arrowBtn span[class*="icon-arrow"],
+.arrowBtn1 span[class*="icon-arrow"] {
   margin-left: 10px;
 }
 
@@ -798,7 +798,7 @@ h3 i {
 }
 
 .review-card {
-  background-image: url('../images/testimonals/Card.png');
+  background-image: url("../images/testimonals/Card.png");
   background-repeat: no-repeat;
   background-size: cover;
   height: 350px;
@@ -865,12 +865,12 @@ h3 i {
 }
 
 button.accordion.active:after {
-  content: '\2212';
+  content: "\2212";
   color: #f76163;
   font-size: 1.375rem;
 }
 button.accordion:after {
-  content: '\002B';
+  content: "\002B";
   font-weight: bold;
   float: right;
   margin-left: 5px;
@@ -1092,19 +1092,20 @@ button.accordion:after {
   flex: 1;
 }
 
-.ourServices img {
+.ourServices > img {
   position: absolute;
-  top: 0;
+  top: 3px;
   width: 100%;
 }
-.services:before {
-  content: '';
+
+.ourServices .swiper-slide::before {
+  content: "";
   width: 1px;
   height: 100%;
   background: #000;
   position: absolute;
   opacity: 0.07;
-  z-index: 999;
+  z-index: -1;
 }
 
 .servicesBody header,
@@ -1146,8 +1147,8 @@ button.accordion:after {
 }
 
 .services > div {
-  width: 250px;
-  height: 250px;
+  width: 200px;
+  height: 200px;
   background: #fff;
   border-radius: 50%;
   position: relative;
@@ -1159,11 +1160,11 @@ button.accordion:after {
 }
 
 .services .icon {
-  font-size: 70px;
+  font-size: 60px;
 }
 
 .services .icon + span {
-  font-size: 25px;
+  font-size: 21px;
   display: block;
   margin-top: 16px;
 }
@@ -1176,6 +1177,10 @@ button.accordion:after {
   align-items: center;
   justify-content: center;
   flex-direction: column;
+  position: absolute;
+  margin-top: 0;
+  top: 50%;
+  transform: translateY(-50%);
 }
 
 .servicesBody .main-section {
@@ -1185,4 +1190,23 @@ button.accordion:after {
 .servicesBody .container .box {
   position: relative;
   z-index: 2;
+}
+
+.ourServices .swiper-slide:nth-child(1) .services {
+  top: 41%;
+}
+.ourServices .swiper-slide:nth-child(2) .services {
+  top: 50.5%;
+}
+
+.ourServices .swiper-slide:nth-child(3) .services {
+  top: 57%;
+}
+
+.ourServices .swiper-slide:nth-child(4) .services {
+  top: 49.5%;
+}
+
+.ourServices .swiper-slide:nth-child(5) .services {
+  top: 37%;
 }
