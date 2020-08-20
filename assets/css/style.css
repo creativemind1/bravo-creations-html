@@ -1092,37 +1092,6 @@ button.accordion:after {
   flex: 1;
 }
 
-/* .swiper-slide.services {
-  width: 242px!important;
-  height: 242px;
-  background: #fff;
-  border-radius: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-}
-
-.service-circle span {
-  font-size: 20px;
-  position: absolute;
-  bottom: 62px;
-  text-align: center;
-}
-
-.services i {
-  position: absolute;
-  font-size: 100px;
-}
-
-.services p{
-  position: absolute;
-  font-size: 20px;
-  line-height: 24px;
-  width: 150px;
-  text-align: center;
-  bottom: 24px;
-} */
 .ourServices img {
   position: absolute;
   top: 0;
@@ -1135,27 +1104,29 @@ button.accordion:after {
   background: #000;
   position: absolute;
   opacity: 0.07;
-  z-index:999; 
+  z-index: 999;
 }
 
-
-.servicesBody header,.test-main header {
-  position: fixed;
+.servicesBody header,
+.test-main header {
+  position: absolute;
   width: 100%;
   top: 0;
 }
 
-.servicesBody footer,.test-main footer {
-  position: fixed;
+.servicesBody footer,
+.test-main footer {
+  position: absolute;
   width: 100%;
   bottom: 0;
 }
 
 .servicesSec {
   position: absolute;
-  /* display: flex;
-  align-self: center;
-  top: 15%; */
+  top: 87px;
+  left: 0;
+  bottom: 0;
+  right: 0;
 }
 
 .service-circle {
@@ -1174,15 +1145,10 @@ button.accordion:after {
   margin-left: 80px;
 }
 
-/* .ourServices .swiper-container{
-  width: 100%;
-  height: auto;
-} */
-
 .services > div {
   width: 250px;
   height: 250px;
-  background: #FFF;
+  background: #fff;
   border-radius: 50%;
   position: relative;
   z-index: 999;
@@ -1190,19 +1156,19 @@ button.accordion:after {
   justify-content: center;
   flex-direction: column;
   align-items: center;
-  }
-  
-  .services .icon {
+}
+
+.services .icon {
   font-size: 70px;
-  }
-  
-  .services .icon + span {
+}
+
+.services .icon + span {
   font-size: 25px;
   display: block;
   margin-top: 16px;
-  }
-  
-  .services {
+}
+
+.services {
   width: 250px;
   height: 250px;
   border-radius: 100%;
@@ -1210,4 +1176,13 @@ button.accordion:after {
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  }
+}
+
+.servicesBody .main-section {
+  width: 100%;
+}
+
+.servicesBody .container .box {
+  position: relative;
+  z-index: 2;
+}
