@@ -1220,10 +1220,25 @@ button.accordion:after {
 .servicesBody .swiper-slide-active .services {
   opacity: 1;
   position: absolute;
-  top: 65%;
+  top: 62.5%;
   transition: 1s ease-in;
 }
 
 .test-main .swiper-wrapper{
   top: 60px;
 }
+.servicesBody .swiper-slide .services > span{
+  position: absolute;
+  top: -25%;
+}
+.servicesBody .swiper-slide-active .services > span{
+  position: absolute;
+  top: -33%;
+}
+
+.servicesBody .swiper-slide.swiper-slide-prev .services > span,
+.servicesBody .swiper-slide.swiper-slide-next .services > span{
+  position: absolute;
+  top: -10%;
+}
+
