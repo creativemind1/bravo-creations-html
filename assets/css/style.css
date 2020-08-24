@@ -281,6 +281,7 @@ h3 i {
   display: flex;
   align-items: center;
   color: #000;
+  padding-left: 30px;
 }
 
 .box1 h6 {
@@ -627,7 +628,7 @@ h3 i {
 
 .footer-1 {
   background: #fff;
-  padding: 20px;
+  padding: 20px 30px;
 }
 
 .bannerBottomLogo {
@@ -716,7 +717,7 @@ h3 i {
 .galleryImages {
   display: flex;
   flex-direction: column;
-  padding: 20px;
+  padding: 20px 30px;
   background: #e5e5e5;
   position: relative;
 }
@@ -1253,3 +1254,6 @@ button.accordion:after {
   top: -10%;
 }
 
+.restoration-ftr{
+  padding: 0 30px;
+}
