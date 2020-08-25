@@ -105,7 +105,7 @@
             <footer class="">
                 <div class="container">
                     <div class="box"><a href="" class="phoneNumber">+78 066 317 70 04</a></div>
-                    <div class="box"><a href="" class="arrowBtn"><span class="icon-down ">
+                    <div class="box"><a href="" class="arrowBtn"><span class="icon-down icon-next">
                             </span>
                         </a></div>
                     <div class="box">
@@ -141,8 +141,10 @@
         var galleryTop = new Swiper('.gallery-top', {
             spaceBetween: 10,
             direction: 'vertical',
+            loop: true,
+            effect: 'fade',
             navigation: {
-                nextEl: '.swiper-button-next',
+                nextEl: '.icon-next',
                 prevEl: '.swiper-button-prev',
             },
             thumbs: {

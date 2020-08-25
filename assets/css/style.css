@@ -117,7 +117,7 @@ h3 i {
 .arrowBtn span.icon-back:focus,
 .arrowBtn span.icon-arrow:focus,
 .arrowBtn1 span.icon-back:focus,
-.arrowBtn1 span.icon-arrow:focus {
+.arrowBtn1 span.icon-arrow:focus,.icon-next:focus {
   border: transparent;
   outline: none;
 }
@@ -989,7 +989,7 @@ button.accordion:after {
 }
 
 .production-sideBar {
-  width: 508px;
+  width: 33%;
   bottom: 0;
   background: #000;
   height: 100vh;
