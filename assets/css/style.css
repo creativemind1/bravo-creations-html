@@ -81,16 +81,14 @@ h3 i {
 /* Css */
 .home-main {
   color: #fff;
-  height: 100%;
+  height: 100vh;
   display: flex;
   flex: 1;
   position: relative;
-}
-
-.home-main {
-  position: relative;
   max-width: 100%;
 }
+
+
 .home-main .main-section {
   position: absolute;
   bottom: 0;
@@ -102,7 +100,7 @@ h3 i {
   justify-content: space-between;
   flex-direction: column;
   /* margin: 20px 35px; */
-  padding: 20px;
+  padding: 20px 30px;
   z-index: 1;
 }
 
@@ -1029,6 +1027,7 @@ button.accordion:after {
 
 .side-bar > span {
   padding: 50px 34px;
+  opacity: 0.5;
 }
 
 .aboutUs-body {
@@ -1281,4 +1280,8 @@ button.accordion:after {
   width: 100%;
   line-height: 27px;
   padding: 11px 14px;
+}
+
+.swiper-slide-thumb-active .side-bar > span{
+  opacity: 1;
 }

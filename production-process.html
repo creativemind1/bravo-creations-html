@@ -14,7 +14,18 @@
 
 <body>
     <div class="home-main">
-        <img src="./assets/images/production-process/production-process.png" alt="Home" class="home-bg" />
+        <div class="swiper-container gallery-top">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"> <img src="./assets/images/production-process/production-process.png"
+                        alt="Home" class="home-bg" />
+                </div>
+                <div class="swiper-slide"> <img src="./assets/images/home/home_bg.png" alt="Home" class="home-bg" />
+                </div>
+                <div class="swiper-slide"> <img src="./assets/images/production-process/production-process.png"
+                    alt="Home" class="home-bg" />
+            </div>
+            </div>
+        </div>
         <div class="main-section">
             <header>
                 <div class="container">
@@ -31,7 +42,7 @@
                                 <a href="./faq.html"><span>06</span>F.A.Q</a>
                                 <a href="./about-us.html"><span>07</span>About Us</a>
                                 <a href="./contact-us.html"><span>08</span>Contact Us</a>
-                                
+
                             </div>
                         </div>
                     </div>
@@ -45,26 +56,42 @@
 
             <section class="home-body">
                 <div class="production-sideBar">
-                    <div class="side-bar">
-                        <div class="logo-num">                      
-                           <img src="./assets/images/production-process/logo-num.png" alt="Home"/>
-                           <span class="num">01</span>
+                    <div class="swiper-container gallery-thumbs">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="side-bar">
+                                    <div class="logo-num">
+                                        <img src="./assets/images/production-process/logo-num.png" alt="Home" />
+                                        <span class="num">01</span>
+                                    </div>
+                                    <span>If you are going to use a passage of Lorem Ipsum, you need to be sure there
+                                        isn't anything embarrassing hidden in the middle of text. </span>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="side-bar">
+                                    <div class="logo-num">
+                                        <img src="./assets/images/production-process/logo-num.png" alt="Home" />
+                                        <span class="num">02</span>
+                                    </div>
+                                    <span>If you are going to use a passage of Lorem Ipsum, you need to be sure there
+                                        isn't
+                                        anything embarrassing hidden in the middle of text. </span>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="side-bar">
+                                    <div class="logo-num">
+                                        <img src="./assets/images/production-process/logo-num.png" alt="Home" />
+                                        <span class="num">03</span>
+                                    </div>
+                                    <span>If you are going to use a passage of Lorem Ipsum, you need to be sure there
+                                        isn't
+                                        anything embarrassing hidden in the middle of text. </span>
+                                </div>
+                            </div>
                         </div>
-                        <span>If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. </span>
-                    </div>
-                    <div class="side-bar">
-                        <div class="logo-num">                      
-                           <img src="./assets/images/production-process/logo-num.png" alt="Home"/>
-                           <span class="num">02</span>
-                        </div>
-                        <span>If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. </span>
-                    </div>
-                    <div class="side-bar">
-                        <div class="logo-num">                      
-                           <img src="./assets/images/production-process/logo-num.png" alt="Home"/>
-                           <span class="num">03</span>
-                        </div>
-                        <span>If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. </span>
+
                     </div>
                 </div>
                 <div class="heading">
@@ -99,6 +126,30 @@
             </footer>
         </div>
     </div>
+
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+    <script>
+        var galleryThumbs = new Swiper('.gallery-thumbs', {
+            spaceBetween: 10,
+            direction: 'vertical',
+            slidesPerView: 2.5,
+            freeMode: true,
+            watchSlidesVisibility: true,
+            watchSlidesProgress: true,
+        });
+        var galleryTop = new Swiper('.gallery-top', {
+            spaceBetween: 10,
+            direction: 'vertical',
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+            thumbs: {
+                swiper: galleryThumbs
+            }
+        });
+    </script>
     <script>
         function openNav() {
             document.getElementById("mySidepanel").style.width = "33%";
