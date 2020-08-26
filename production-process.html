@@ -22,10 +22,10 @@
                 <div class="swiper-slide"> <img src="./assets/images/home/home_bg.png" alt="Home" class="home-bg" />
                 </div>
                 <div class="swiper-slide"> <img src="./assets/images/production-process/production-process.png"
-                    alt="Home" class="home-bg" />
-            </div>
-            <div class="swiper-slide"> <img src="./assets/images/home/home_bg.png" alt="Home" class="home-bg" />
-            </div>
+                        alt="Home" class="home-bg" />
+                </div>
+                <div class="swiper-slide"> <img src="./assets/images/home/home_bg.png" alt="Home" class="home-bg" />
+                </div>
             </div>
         </div>
         <div class="main-section">
@@ -143,33 +143,31 @@
     <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 
     <script>
-        var galleryThumbs = new Swiper('.gallery-thumbs', {
-            spaceBetween: 10,
-            direction: 'vertical',
-            slidesPerView: 2.5,
-            mousewheel: true,
-            freeMode: true,
-            // watchSlidesVisibility: true,
-            // watchSlidesProgress: true,
-            centeredSlides: true,
-            pagination: {
-            el: '.swiper-pagination',
-            clickable: true,
-            },
-            });
         var galleryTop = new Swiper('.gallery-top', {
             spaceBetween: 10,
             direction: 'vertical',
-            loop: true,
             effect: 'fade',
+            loop: true,
             navigation: {
                 nextEl: '.icon-next',
                 prevEl: '.swiper-button-prev',
             },
-            thumbs: {
-                swiper: galleryThumbs
-            }
+            loop: true,
+            loopedSlides: 4
         });
+        var galleryThumbs = new Swiper('.gallery-thumbs', {
+            spaceBetween: 10,
+            centeredSlides: true,
+            direction: 'vertical',
+            slidesPerView: 2.5,
+            touchRatio: 0.2,
+            mousewheel: true,
+            slideToClickedSlide: true,
+            loop: true,
+            loopedSlides: 4
+        });
+        galleryTop.controller.control = galleryThumbs;
+        galleryThumbs.controller.control = galleryTop;
     </script>
     <script>
         function openNav() {
