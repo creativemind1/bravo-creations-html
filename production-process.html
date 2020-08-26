@@ -24,13 +24,15 @@
                 <div class="swiper-slide"> <img src="./assets/images/production-process/production-process.png"
                     alt="Home" class="home-bg" />
             </div>
+            <div class="swiper-slide"> <img src="./assets/images/home/home_bg.png" alt="Home" class="home-bg" />
+            </div>
             </div>
         </div>
         <div class="main-section">
             <header>
                 <div class="container">
                     <div class="box">
-                        <a href="javascript:void(0);" class="menu" onclick="openNav()"> Menu</a>
+                        <a href="javascript:void(0);" class="menu sticky" onclick="openNav()"> Menu</a>
                         <div id="mySidepanel" class="sidepanel">
                             <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
                             <div class="sideBar">
@@ -90,6 +92,17 @@
                                         anything embarrassing hidden in the middle of text. </span>
                                 </div>
                             </div>
+                            <div class="swiper-slide">
+                                <div class="side-bar">
+                                    <div class="logo-num">
+                                        <img src="./assets/images/production-process/logo-num.png" alt="Home" />
+                                        <span class="num">04</span>
+                                    </div>
+                                    <span>If you are going to use a passage of Lorem Ipsum, you need to be sure there
+                                        isn't
+                                        anything embarrassing hidden in the middle of text. </span>
+                                </div>
+                            </div>
                         </div>
 
                     </div>
@@ -104,7 +117,7 @@
 
             <footer class="">
                 <div class="container">
-                    <div class="box"><a href="" class="phoneNumber">+78 066 317 70 04</a></div>
+                    <div class="box"><a href="" class="phoneNumber sticky">+78 066 317 70 04</a></div>
                     <div class="box"><a href="" class="arrowBtn2"><span class="icon-down icon-next">
                             </span>
                         </a></div>
@@ -134,10 +147,16 @@
             spaceBetween: 10,
             direction: 'vertical',
             slidesPerView: 2.5,
+            mousewheel: true,
             freeMode: true,
-            watchSlidesVisibility: true,
-            watchSlidesProgress: true,
-        });
+            // watchSlidesVisibility: true,
+            // watchSlidesProgress: true,
+            centeredSlides: true,
+            pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+            },
+            });
         var galleryTop = new Swiper('.gallery-top', {
             spaceBetween: 10,
             direction: 'vertical',
