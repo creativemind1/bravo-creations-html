@@ -161,6 +161,11 @@ h3 i {
   font-size: 1.125rem;
   font-family: PlayfairDisplay-Bold;
 }
+
+.container .quote-text{
+  margin-left: 30px;
+}
+
 .explore img {
   width: 90px;
   height: 90px;
@@ -277,6 +282,15 @@ h3 i {
 
 .restorationOrder h1 {
   width: 900px;
+  text-align: center;
+}
+
+.restorationOrder-text{
+  font-size: 1rem;
+  width: 600px;
+  line-height: 25px;
+  text-align: center;
+  margin-bottom: 20px;
 }
 
 .restorationTitle p {
@@ -335,6 +349,10 @@ h3 i {
 .restoration-section,
 .aboutUs-footer {
   position: relative;
+}
+
+.aboutUs-footer .register{
+  flex: 0;
 }
 
 .jewel {
@@ -510,7 +528,7 @@ h3 i {
   font-size: 2.25rem;
 }
 .sideBar {
-  margin: 30px 30px;
+  margin: 30px 40px;
 }
 .sideBar a {
   position: relative;
@@ -622,6 +640,7 @@ h3 i {
 .bottomImages {
   display: flex;
   justify-content: space-between;
+  margin-top: 50px;
 }
 
 .restoration-4 {
@@ -852,6 +871,7 @@ h3 i {
 
 .userReview span {
   color: #7f7f7f;
+  font-size: 0.875rem;
 }
 
 .logo-user {
@@ -1023,7 +1043,7 @@ button.accordion:after {
   opacity: 0.7;
   display: flex;
   flex-direction: column;
-  padding: 40px;
+  padding: 35px;
   cursor: pointer;
   text-align: start;
 }
@@ -1155,7 +1175,7 @@ button.accordion:after {
 
 .servicesSec,.test-Sec {
   position: absolute;
-  top: 87px;
+  top: 100px;
   left: 0;
   bottom: 0;
   right: 0;
