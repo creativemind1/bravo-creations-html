@@ -1,0 +1,41 @@
+Homepage:
+
+1) Slider speed (3-4 seconds) Auto slide.
+2) Border color around icons (social media) is different than Figma
+3) Top right text and button font is not correct
+4) Register / Login - font-family bold
+5) Button top right give padding right left like Figma
+6) Phone Number font-size should be little bit more
+7) Spacing for phone number like social media
+
+Our Services:
+
+1) Remove horizontal scroller (for larger screen)
+2) Replace the current one on click of other.
+3) When click on the center icon - should take to restoration page
+
+Our Gallery:
+
+1) Remove Scroller (Vertical scroller) - use my code..
+2) scrolltoTop should be smooth scroll to top (check link I gave for smooth scrolling css-tricks).
+
+
+Production process:
+
+Left side is the vertical scroller (vertical slider), where the highlight white color is the current slide. 
+So when we scroll, the right main image should also get changed.
+
+
+Our Bravo vs others:
+
+No UI changes as of now.
+
+FAQ:
+
+No changes
+
+Contact us:
+
+1) Map is smaller (follow my instructions...)
+2) Unable to click on form (check my code I gave)
+

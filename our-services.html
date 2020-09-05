@@ -62,7 +62,7 @@
                                 <span>02</span>
                                 <a href="./restoration.html">
                                     <span class="icon icon-wax"></span>
-                                     <span>Wax
+                                    <span>Wax
                                         Prototype</span>
                                 </a>
                             </div>
@@ -80,7 +80,7 @@
                             <div class="services">
                                 <span>04</span>
                                 <a href="./restoration.html">
-                                   <span class="icon icon-cad"></span>
+                                    <span class="icon icon-cad"></span>
                                     <span>CAD</span>
                                 </a>
                             </div>
@@ -126,7 +126,7 @@
                                 <span>09</span>
                                 <a href="./restoration.html">
                                     <span class="icon icon-ask-us"></span>
-                                   <span>Not Sure? Ask us</span>
+                                    <span>Not Sure? Ask us</span>
                                 </a>
                             </div>
                         </div>
@@ -164,17 +164,42 @@
 
     </div>
 
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            $(".swiper-slide-active .services a").click(function () {
+                window.location.href = "./restoration.html";
+            });
+
+            $(".swiper-slide .services a").attr("href", "#");
+
+            $(".swiper-slide-active .services a").click(function () {
+                $(".swiper-slide-active .services a").attr("href", "./restoration.html");
+            });
+
+            $(".swiper-slide-active .services a").attr("href", "./restoration.html");
+
+            $(".swiper-slide .services a").click(function () {
+                setTimeout(function () {
+                    window.location.href = "./restoration.html";
+                }, 1000)
+            });
+        });
+    </script>
+
     <!-- Swiper JS -->
     <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 
     <!-- Service Page Swiper -->
     <script>
         var swiper = new Swiper('#servicePage', {
+            speed: 1000,
             slidesPerView: 4.5,
             loop: true,
             spaceBetween: 40,
-            slideToClickedSlide:true,
-            centeredSlides:true,
+            slideToClickedSlide: true,
+            centeredSlides: true,
             pagination: {
                 el: '.swiper-pagination',
                 clickable: true,
