@@ -672,7 +672,7 @@ h3 i {
 }
 
 .footer-1 .container a,
-.footer-2 .container a {
+.footer-2 .container a,.black {
   color: #000;
 }
 
@@ -1220,7 +1220,7 @@ button.accordion:after {
   background: #fff;
   border-radius: 50%;
   position: relative;
-  z-index: 999;
+  z-index: 10;
   display: flex;
   justify-content: center;
   flex-direction: column;
@@ -1356,6 +1356,14 @@ button.accordion:after {
   background-color: #000;
   width: 97%;
   height: 80px;
+}
+
+.services img{
+  position: absolute;
+  bottom: 4px;
+  z-index: 11;
+  font-size: -81px;
+  width: 175px;
 }
 
 @media only screen and (min-width: 1800px) {
