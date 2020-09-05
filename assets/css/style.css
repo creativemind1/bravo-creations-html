@@ -151,7 +151,7 @@ h3 i {
   z-index: 1;
 }
 
-.quote-text {
+.quote-text,.send-btn {
   background-color: #cda870;
   border-radius: 50px;
   padding: 8px 14px;
@@ -166,7 +166,7 @@ h3 i {
 
 .quote-text:hover {
   background: #fff;
-  color: #000;
+  color: #000!important;
 }
 
 .container .quote-text {
@@ -689,9 +689,10 @@ h3 i {
 
 .bannerIcon {
   position: absolute;
-  top: -50px;
-  color: black;
+  top: 42px;
+  color: #000;
   z-index: 1;
+  left: 48%;
 }
 
 .mission,
@@ -971,7 +972,7 @@ button.accordion:after {
   background: #fff;
   line-height: 20px;
   width: 100%;
-  height: 490px;
+  height: 100%!important;
 }
 
 .map a {
@@ -989,6 +990,7 @@ button.accordion:after {
 }
 .map iframe {
   padding: 10px;
+  height: 430px;
 }
 
 .contact-us {
@@ -1006,6 +1008,7 @@ button.accordion:after {
   justify-content: space-evenly;
   padding: 0px 0 20px;
   background: #e5e5e5;
+  flex: 0.7;
 }
 
 .contact-us input,
@@ -1325,7 +1328,7 @@ button.accordion:after {
   width: 20%;
 }
 
-.contact-us .quote-text {
+.contact-us .send-btn {
   width: 100%;
   line-height: 27px;
   padding: 11px 14px;
@@ -1353,4 +1356,11 @@ button.accordion:after {
   background-color: #000;
   width: 97%;
   height: 80px;
+}
+
+@media only screen and (min-width: 1800px) {
+.map iframe {
+  padding: 10px;
+  height: 515px;
+}
 }

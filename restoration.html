@@ -12,7 +12,7 @@
     <title>Brawo Creations</title>
 </head>
 
-<body>
+<body id="smoothMain">
     <div class="restoration-main">
         <div class="main-section">
             <header>
@@ -60,7 +60,7 @@
                 <footer class="footerBtn">
                     <div class="container restoration-ftr">
                         <div class="box"><a href="" class="phoneNumber">+78 066 317 70 04</a></div>
-                        <div class="box"><a href="" class="arrowBtn"><span class="icon-down ">
+                        <div class="box"><a href="#smoothRestoration" class="arrowBtn"><span class="icon-down ">
                                 </span>
                         </div>
                         <div class="box">
@@ -85,7 +85,7 @@
 
 
     </div>
-    <div class="restoration-2">
+    <div id="smoothRestoration" class="restoration-2">
         <div class="order">
             <div class="order1">
                 <h1>Place an order</h1>
@@ -172,7 +172,7 @@
     <footer class="footer-1">
         <div class="container">
             <div class="box"><a href="" class="phoneNumber">+78 066 317 70 04</a></div>
-            <div class="box"><a href="" class="arrowBtn"><span class="icon-up ">
+            <div class="box"><a href="#smoothMain" class="arrowBtn"><span class="icon-up ">
                     </span>
             </div>
             <div class="box">
@@ -192,6 +192,44 @@
         </div>
     </footer>
 
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script>
+        $('a[href*="#"]')
+            // Remove links that don't actually link to anything
+            .not('[href="#"]')
+            .not('[href="#0"]')
+            .click(function (event) {
+                // On-page links
+                if (
+                    location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '')
+                    &&
+                    location.hostname == this.hostname
+                ) {
+                    // Figure out element to scroll to
+                    var target = $(this.hash);
+                    target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+                    // Does a scroll target exist?
+                    if (target.length) {
+                        // Only prevent default if animation is actually gonna happen
+                        event.preventDefault();
+                        $('html, body').animate({
+                            scrollTop: target.offset().top
+                        }, 1000, function () {
+                            // Callback after animation
+                            // Must change focus!
+                            var $target = $(target);
+                            $target.focus();
+                            if ($target.is(":focus")) { // Checking if the target was focused
+                                return false;
+                            } else {
+                                $target.attr('tabindex', '-1'); // Adding tabindex for elements not focusable
+                                $target.focus(); // Set focus again
+                            };
+                        });
+                    }
+                }
+            });</script>
 
     <!-- Swiper JS -->
     <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
