@@ -1087,6 +1087,20 @@ button.accordion:after {
   opacity: 0.5;
 }
 
+.swiper-slide-prev .side-bar > span:before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 65px;
+  z-index: 9999;
+  background: rgb(0 0 0 / 98%);
+  background: linear-gradient(
+    90deg,
+    rgb(60 55 55 / 38%) 23%,
+    rgb(27 21 21) 91%
+  );
+}
+
 .aboutUs-body {
   display: flex;
   align-items: center;
@@ -1305,8 +1319,8 @@ button.accordion:after {
   position: absolute;
   top: 62.5%;
   /* transition: 0.5s; */
-  background-image: url('../images/our-services/circle-bottom.png');
-  width:368px;
+  background-image: url("../images/our-services/circle-bottom.png");
+  width: 368px;
   height: 354px;
   background-repeat: no-repeat;
 }
@@ -1371,13 +1385,14 @@ button.accordion:after {
   height: 100px;
 }
 
-  .menu-bar a.menu{
+.menu-bar a.menu {
   position: relative;
   font-size: 1.125rem;
   padding: 28px 55px;
-  }
+}
 
-  .menu-bar a.menu:before, .menu-bar a.menu:after {
+.menu-bar a.menu:before,
+.menu-bar a.menu:after {
   content: "";
   width: 40px;
   height: 2px;
@@ -1385,17 +1400,17 @@ button.accordion:after {
   position: absolute;
   left: 0;
   top: 34px;
-  }
-  
-  .menu-bar a.menu:after {
+}
+
+.menu-bar a.menu:after {
   top: 43px;
-  }
-  
-  .phoneSticky{
+}
+
+.phoneSticky {
   position: relative;
-  }
-  
-  .sticky1 {
+}
+
+.sticky1 {
   position: absolute;
   bottom: -42px;
   background-color: #000;
@@ -1403,29 +1418,28 @@ button.accordion:after {
   height: 100px;
   left: -15px;
   padding: 0px 0px 0px 20px;
-  }
-  
-  .restorationBody{
+}
+
+.restorationBody {
   overflow: hidden;
-  }
-  
-  
+}
+
 @media only screen and (min-width: 1800px) {
   .map iframe {
     padding: 10px;
     height: 515px;
   }
   .sticky1 {
-  position: absolute;
-  bottom: -54px;
-  background-color: #000;
-  width: 99%;
-  height: 90px;
-  left: -15px;
-  padding: 20px 20px 0;
-  overflow: hidden;
+    position: absolute;
+    bottom: -54px;
+    background-color: #000;
+    width: 99%;
+    height: 90px;
+    left: -15px;
+    padding: 20px 20px 0;
+    overflow: hidden;
   }
   .sticky {
-  top: -11px;
+    top: -11px;
   }
 }
