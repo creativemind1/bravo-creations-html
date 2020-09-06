@@ -42,7 +42,7 @@
                                 <a href="./faq.html"><span>06</span>F.A.Q</a>
                                 <a href="./about-us.html"><span>07</span>About Us</a>
                                 <a href="./contact-us.html"><span>08</span>Contact Us</a>
-                                
+
                             </div>
                         </div>
                     </div>
@@ -55,9 +55,12 @@
             </header>
 
             <section class="aboutUs-body">
-                <div class="box"><a href="" class="arrowBtn"><span class="icon-back  about-home-back">
-                        </span>
-                        <span class="icon-arrow about-home-arrow"></span></a></div>
+                <div class="box">
+                    <a href="" class="arrowBtn">
+                        <div class="">&nbsp;</div>
+                        <div class="">&nbsp;</div>
+                    </a>
+                </div>
                 <div class="heading">
                     <h1>
                         About <i class="Italic">Us</i>
@@ -94,7 +97,7 @@
     <div id="downAboutUs" class="mainAboutUs">
         <div class="box"><a href="#downAboutUs" class="bannerBottomLogo">
                 <img src="./assets/images/about-us/bottomBanner.png" alt="Home" />
-            <span class="icon-down bannerIcon"></span></a>
+                <span class="icon-down bannerIcon"></span></a>
         </div>
         <div class="new-section">
             <div class="aboutUs-section">
@@ -314,7 +317,7 @@
             });</script>
 
 
-    
+
     <!-- Swiper JS -->
     <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 
@@ -375,7 +378,7 @@
 
     <!-- About Us Section Swiper-->
     <script>
-        var swiper = new Swiper('#aboutUsImage', {
+        const aboutUsSwiper = new Swiper('#aboutUsImage', {
             slidesPerView: 1.5,
             spaceBetween: 20,
             pagination: {

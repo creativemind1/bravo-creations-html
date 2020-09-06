@@ -7,6 +7,11 @@
   margin: 0px;
   padding: 0;
 }
+
+:focus {
+  outline: none;
+}
+
 @font-face {
   font-family: PlayfairDisplay-Regular;
   src: url(../fonts/PlayfairDisplay-Regular.ttf);
@@ -151,7 +156,8 @@ h3 i {
   z-index: 1;
 }
 
-.quote-text,.send-btn {
+.quote-text,
+.send-btn {
   background-color: #cda870;
   border-radius: 50px;
   padding: 8px 14px;
@@ -166,7 +172,7 @@ h3 i {
 
 .quote-text:hover {
   background: #fff;
-  color: #000!important;
+  color: #000 !important;
 }
 
 .container .quote-text {
@@ -672,7 +678,8 @@ h3 i {
 }
 
 .footer-1 .container a,
-.footer-2 .container a,.black {
+.footer-2 .container a,
+.black {
   color: #000;
 }
 
@@ -972,7 +979,7 @@ button.accordion:after {
   background: #fff;
   line-height: 20px;
   width: 100%;
-  height: 100%!important;
+  height: 100% !important;
 }
 
 .map a {
@@ -1358,7 +1365,7 @@ button.accordion:after {
   height: 80px;
 }
 
-.services img{
+.services img {
   position: absolute;
   bottom: 4px;
   z-index: 11;
@@ -1367,8 +1374,8 @@ button.accordion:after {
 }
 
 @media only screen and (min-width: 1800px) {
-.map iframe {
-  padding: 10px;
-  height: 515px;
-}
+  .map iframe {
+    padding: 10px;
+    height: 515px;
+  }
 }
