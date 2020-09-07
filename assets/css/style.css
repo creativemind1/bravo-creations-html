@@ -2,6 +2,18 @@
   width: 0px;
 }
 
+@-moz-document url-prefix() {
+  /* Disable scrollbar Firefox */
+  html {
+    scrollbar-width: none;
+  }
+}
+
+body::-webkit-scrollbar {
+  width: 0px;
+  background: transparen;
+}
+
 * {
   box-sizing: border-box;
   margin: 0px;
@@ -1052,7 +1064,8 @@ button.accordion:after {
   top: 0;
   right: 0;
   left: 0;
-  overflow: auto;
+  /* overflow: auto; */
+  padding: 60px 0;
 }
 
 .side-bar {
@@ -1087,18 +1100,15 @@ button.accordion:after {
   opacity: 0.5;
 }
 
-.swiper-slide-prev .side-bar > span:before {
+.swiper-slide-prev .side-bar > span:before,
+.swiper-slide-next .side-bar > span:before {
   content: "";
   position: absolute;
   width: 100%;
-  height: 65px;
+  height: 100px;
   z-index: 9999;
   background: rgb(0 0 0 / 98%);
-  background: linear-gradient(
-    90deg,
-    rgb(60 55 55 / 38%) 23%,
-    rgb(27 21 21) 91%
-  );
+  background: linear-gradient(90deg, rgb(4 3 3 / 69%) 23%, rgb(41 32 32) 91%);
 }
 
 .aboutUs-body {
@@ -1163,6 +1173,7 @@ button.accordion:after {
 
 .restorationImage .swiper-slide {
   background: #f6f6f6;
+  max-width: 600px;
 }
 
 .w50 {
@@ -1381,7 +1392,7 @@ button.accordion:after {
   position: sticky;
   top: -20px;
   background-color: #000;
-  width: 97%;
+  width: 95%;
   height: 100px;
 }
 
@@ -1422,6 +1433,19 @@ button.accordion:after {
 
 .restorationBody {
   overflow: hidden;
+}
+
+.swiper-slide.swiper-slide-next .logo-num img,
+.swiper-slide.swiper-slide-prev .logo-num img {
+  opacity: 0.2;
+}
+
+.swiper-slide.swiper-slide-next .logo-num .num,
+.swiper-slide.swiper-slide-prev .logo-num .num {
+  opacity: 0.2;
+}
+.home-main .main-section {
+  padding-bottom: 0;
 }
 
 @media only screen and (min-width: 1800px) {
