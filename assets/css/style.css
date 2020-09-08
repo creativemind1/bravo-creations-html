@@ -363,6 +363,7 @@ h3 i {
   flex-direction: column;
   margin: 0px;
   width: 100%;
+  height: 100vh;
 }
 .jewel-vector {
   display: flex;
@@ -375,6 +376,10 @@ h3 i {
 .restoration-section,
 .aboutUs-footer {
   position: relative;
+}
+
+.aboutUs-footer{
+  padding: 20px 0;
 }
 
 .aboutUs-footer .register {
@@ -687,6 +692,7 @@ h3 i {
   bottom: 4px;
   right: 0;
   left: 0;
+  padding: 20px 0px;
 }
 .footerBtn .container a {
   color: #fff;
@@ -717,7 +723,12 @@ h3 i {
   left: 48%;
 }
 
-.mission,
+.mission{
+  text-align: center;
+  padding: 50px;
+  width: 50%;
+}
+
 .job {
   text-align: center;
   padding: 50px;
@@ -821,7 +832,7 @@ h3 i {
   flex: 0.8;
   justify-content: center;
   text-align: end;
-  width: 50%;
+  width: 65%;
   margin: 0 0 0 auto;
 }
 
@@ -830,7 +841,7 @@ h3 i {
   flex-direction: column;
   flex: 0.8;
   justify-content: center;
-  width: 53%;
+  width: 65%;
   margin: 0 auto 0 0;
 }
 
@@ -1299,6 +1310,11 @@ button.accordion:after {
 
 .servicesBody .container .box,
 .test-main .container .box {
+  position: relative;
+  /* z-index: 2; */
+}
+
+.service-prev,.service-next{
   position: relative;
   z-index: 2;
 }
