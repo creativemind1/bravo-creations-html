@@ -378,7 +378,7 @@ h3 i {
   position: relative;
 }
 
-.aboutUs-footer{
+.aboutUs-footer {
   padding: 20px 0;
 }
 
@@ -723,7 +723,7 @@ h3 i {
   left: 48%;
 }
 
-.mission{
+.mission {
   text-align: center;
   padding: 50px;
   width: 50%;
@@ -1314,7 +1314,8 @@ button.accordion:after {
   /* z-index: 2; */
 }
 
-.service-prev,.service-next{
+.service-prev,
+.service-next {
   position: relative;
   z-index: 2;
 }
@@ -1348,7 +1349,7 @@ button.accordion:after {
   opacity: 1;
   position: absolute;
   top: 62.5%;
-  /* transition: 0.5s; */
+  transition: 0.5s;
   background-image: url("../images/our-services/circle-bottom.png");
   width: 368px;
   height: 354px;
