@@ -163,7 +163,7 @@
 
 
     </div>
-    <div id="smoothMain" >
+    <div id="smoothMain">
         <div class="restoration-main" id="RestorationSmooth">
             <div class="main-section">
                 <header>
@@ -181,7 +181,7 @@
                                     <a href="./faq.html"><span>06</span>F.A.Q</a>
                                     <a href="./about-us.html"><span>07</span>About Us</a>
                                     <a href="./contact-us.html"><span>08</span>Contact Us</a>
-                                    
+
                                 </div>
                             </div>
                         </div>
@@ -200,7 +200,8 @@
                     </div>
                 </div>
                 <section class="restoration-section">
-                    <div> <img src="./assets/images/restoration/restore-home.png" alt="Home" class="restoration-bg"></div>
+                    <div> <img src="./assets/images/restoration/restore-home.png" alt="Home" class="restoration-bg">
+                    </div>
                     <div class="jewel-vector">
                         <div> <img src="./assets/images/restoration/jewel.png" alt="Home" class="jewel">
                         </div>
@@ -228,13 +229,13 @@
                                         <a href="#"><i class="icon-message"></i></a></li>
                                 </ul>
                             </div>
-                            </div>
+                        </div>
                     </footer>
                 </section>
-    
+
             </div>
-    
-    
+
+
         </div>
         <div id="smoothRestoration" class="restoration-2">
             <div class="order">
@@ -270,11 +271,14 @@
             <div class="restorationImage">
                 <div id="restorationImage" class="swiper-container">
                     <div class="swiper-wrapper">
-                        <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-ring.png" alt="Home">
+                        <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-ring.png"
+                                alt="Home">
                         </div>
-                        <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-ring.png" alt="Home">
+                        <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-ring.png"
+                                alt="Home">
                         </div>
-                        <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-slide2.png" alt="Home">
+                        <div class="swiper-slide"> <img src="./assets/images/restoration/restoration-slide2.png"
+                                alt="Home">
                         </div>
                     </div>
                 </div>
@@ -289,7 +293,8 @@
                 <div class="restorationOrder">
                     <h1>There are many variations of passages of Lorem Ipsum available, but the majority have suffered
                         alteration</h1>
-                    <span class="restorationOrder-text">There are many variations of passages of Lorem Ipsum available, but the majority have suffered
+                    <span class="restorationOrder-text">There are many variations of passages of Lorem Ipsum available,
+                        but the majority have suffered
                         alteration in some form, by injected humour, or randomised words which don't look even slightly
                         believable.</span>
                     <span>
@@ -342,8 +347,8 @@
                 </div>
             </div>
         </footer>
-    
-    
+
+
         <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
         <script>
             $('a[href*="#"]')
@@ -352,18 +357,23 @@
                 .not('[href="#0"]')
                 .click(function (event) {
                     // On-page links
-                    if (
-                        location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '')
-                        &&
-                        location.hostname == this.hostname
-                    ) {
-                        // Figure out element to scroll to
-                        var target = $(this.hash);
-                        target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
-                        // Does a scroll target exist?
-                        if (target.length) {
-                            // Only prevent default if animation is actually gonna happen
-                            event.preventDefault();
+                    scrollToDownAfterSeconds(event, this);
+                });</script>
+        <script>
+            function scrollToDownAfterSeconds(event, that) {
+                if (
+                    location.pathname.replace(/^\//, '') == that.pathname.replace(/^\//, '')
+                    &&
+                    location.hostname == that.hostname
+                ) {
+                    // Figure out element to scroll to
+                    var target = $(that.hash);
+                    target = target.length ? target : $('[name=' + that.hash.slice(1) + ']');
+                    // Does a scroll target exist?
+                    if (target.length) {
+                        // Only prevent default if animation is actually gonna happen
+                        event.preventDefault();
+                        setTimeout(function () {
                             $('html, body').animate({
                                 scrollTop: target.offset().top
                             }, 1000, function () {
@@ -378,13 +388,14 @@
                                     $target.focus(); // Set focus again
                                 };
                             });
-                        }
+                        }, 1500)
                     }
-                });</script>
-    
+                }
+            }
+        </script>
         <!-- Swiper JS -->
         <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
-    
+
         <!-- Restoration Middle Section Swiper-->
         <script>
             var swiper = new Swiper('#restorationImage', {
@@ -418,24 +429,24 @@
                 },
             });
         </script>
-    
+
         <script>
             function openNav() {
                 document.getElementById("mySidepanel").style.width = "33%";
                 document.getElementById("mySidepanel").style.borderRight = "1px solid #cda870";
             }
-    
+
             function closeNav() {
                 document.getElementById("mySidepanel").style.width = "0";
                 document.getElementById("mySidepanel").style.borderRight = "none";
-    
+
             }
         </script>
     </div>
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 
-     <!-- <script>
+    <!-- <script>
         $(document).ready(function () {
             $(".swiper-slide-active .services a").click(function () {
                 window.location.href = "./restoration.html";
