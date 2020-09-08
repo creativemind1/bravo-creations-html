@@ -358,10 +358,11 @@ h3 i {
 }
 .restoration-main .main-section {
   display: flex;
-  flex: 1;
+  /* flex: 1; */
   justify-content: space-between;
   flex-direction: column;
   margin: 0px;
+  width: 100%;
 }
 .jewel-vector {
   display: flex;
@@ -615,7 +616,8 @@ h3 i {
 }
 
 .restoration-2 .order {
-  flex: 0.25;
+  /* flex: 0.25; */
+  width: 20%;
 }
 
 .order1,
@@ -640,7 +642,8 @@ h3 i {
 .restorationTitle {
   display: flex;
   flex-direction: column;
-  flex: 0.25;
+  /* flex: 0.25; */
+  width: 26%;
 }
 
 .restoration-2 .Image {
@@ -1165,7 +1168,7 @@ button.accordion:after {
 }
 
 .restorationImage {
-  flex: 0.5;
+  /* flex: 0.5; */
   justify-content: space-between;
   width: 50%;
   height: 100%;
