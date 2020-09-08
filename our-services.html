@@ -48,9 +48,9 @@
                 <div id="servicePage" class="swiper-container">
                     <div class="swiper-wrapper">
                         <div class="swiper-slide">
-                            <div class="services ">
+                            <div class="services">
                                 <span>01</span>
-                                <a href="#RestorationSmooth">
+                                <a href="#RestorationSmooth" id="eventAction">
                                     <span class="icon icon-stone">
                                     </span>
                                     <span>Casting</span>
@@ -60,7 +60,7 @@
                         <div class="swiper-slide">
                             <div class="services">
                                 <span>02</span>
-                                <a href="#RestorationSmooth">
+                                <a href="#RestorationSmooth" id="eventAction">
                                     <span class="icon icon-wax"></span>
                                     <span>Wax
                                         Prototype</span>
@@ -70,7 +70,7 @@
                         <div class="swiper-slide">
                             <div class="services">
                                 <span>03</span>
-                                <a href="#RestorationSmooth">
+                                <a href="#RestorationSmooth" id="eventAction">
                                     <span class="icon icon-custom-design"></span>
                                     <span>Complete Custom Design</span>
                                 </a>
@@ -79,7 +79,7 @@
                         <div class="swiper-slide">
                             <div class="services">
                                 <span>04</span>
-                                <a href="#RestorationSmooth">
+                                <a href="#RestorationSmooth" id="eventAction">
                                     <span class="icon icon-cad"></span>
                                     <span>CAD</span>
                                 </a>
@@ -88,7 +88,7 @@
                         <div class="swiper-slide">
                             <div class="services">
                                 <span>05</span>
-                                <a href="#RestorationSmooth">
+                                <a href="#RestorationSmooth" id="eventAction">
                                     <span class="icon icon-mold"></span>
                                     <span>Stone Setting</span>
                                 </a>
@@ -97,7 +97,7 @@
                         <div class="swiper-slide">
                             <div class="services">
                                 <span>06</span>
-                                <a href="#RestorationSmooth">
+                                <a href="#RestorationSmooth" id="eventAction">
                                     <span class="icon icon-engraving"></span>
                                     <span>Engraving</span>
                                 </a>
@@ -106,7 +106,7 @@
                         <div class="swiper-slide">
                             <div class="services">
                                 <span>07</span>
-                                <a href="#RestorationSmooth">
+                                <a href="#RestorationSmooth" id="eventAction">
                                     <span class="icon icon-repair"></span>
                                     <span>Repair</span>
                                 </a>
@@ -115,7 +115,7 @@
                         <div class="swiper-slide">
                             <div class="services">
                                 <span>08</span>
-                                <a href="#RestorationSmooth">
+                                <a href="#RestorationSmooth" id="eventAction">
                                     <span class="icon icon-manufacturing"></span>
                                     <span>Manufacturing</span>
                                 </a>
@@ -124,7 +124,7 @@
                         <div class="swiper-slide">
                             <div class="services">
                                 <span>09</span>
-                                <a href="#RestorationSmooth">
+                                <a href="#RestorationSmooth" id="eventAction">
                                     <span class="icon icon-ask-us"></span>
                                     <span>Not Sure? Ask us</span>
                                 </a>
@@ -203,7 +203,8 @@
                     <div> <img src="./assets/images/restoration/restore-home.png" alt="Home" class="restoration-bg">
                     </div>
                     <div class="jewel-vector">
-                        <div> <img src="./assets/images/restoration/jewel.png" alt="Home" class="jewel">
+                        <div>
+                            <span class="icon icon-custom-design mainIcon"></span>
                         </div>
                         <div> <img src="./assets/images/restoration/vector.png" alt="Home" class="bannerTopLogo">
                             <img src="./assets/images/restoration/ellipse.png" alt="Home" class=" ellipse">
@@ -357,10 +358,15 @@
                 .not('[href="#0"]')
                 .click(function (event) {
                     // On-page links
-                    scrollToDownAfterSeconds(event, this);
+                    // console.log($(this).attr('id'));
+                    // console.log(event.target, '==event==')
+                    // alert();
+                    var myAction = $(this).attr('id');
+                    scrollToDownAfterSeconds(event, this, myAction);
+
                 });</script>
         <script>
-            function scrollToDownAfterSeconds(event, that) {
+            function scrollToDownAfterSeconds(event, that, myAction) {
                 if (
                     location.pathname.replace(/^\//, '') == that.pathname.replace(/^\//, '')
                     &&
@@ -373,6 +379,7 @@
                     if (target.length) {
                         // Only prevent default if animation is actually gonna happen
                         event.preventDefault();
+                        var actionTimeout = myAction === 'eventAction' ? 1500 : 0;
                         setTimeout(function () {
                             $('html, body').animate({
                                 scrollTop: target.offset().top
@@ -388,7 +395,7 @@
                                     $target.focus(); // Set focus again
                                 };
                             });
-                        }, 1500)
+                        }, actionTimeout)
                     }
                 }
             }
@@ -445,6 +452,11 @@
     </div>
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script>
+        $(document).on('click', '.servicesBody .swiper-slide-active .services a', function () {
+            var theClass = $(this).attr('class');
+        });
+    </script>
 
     <!-- <script>
         $(document).ready(function () {

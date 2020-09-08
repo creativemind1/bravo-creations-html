@@ -1451,6 +1451,17 @@ button.accordion:after {
   padding-bottom: 0;
 }
 
+.mainIcon {
+  position: relative;
+  z-index: 9999;
+  font-size: 70px;
+}
+
+.services .icon,
+.services .icon + span {
+  pointer-events: none;
+}
+
 @media only screen and (min-width: 1800px) {
   .map iframe {
     padding: 10px;
