@@ -1393,13 +1393,13 @@ button.accordion:after {
   top: -20px;
   background-color: #000;
   width: 95%;
-  height: 100px;
+  height: 45px;
 }
 
 .menu-bar a.menu {
   position: relative;
   font-size: 1.125rem;
-  padding: 28px 55px;
+  padding: 15px 55px;
 }
 
 .menu-bar a.menu:before,
@@ -1410,11 +1410,11 @@ button.accordion:after {
   background: #fff;
   position: absolute;
   left: 0;
-  top: 34px;
+  top: 20px;
 }
 
 .menu-bar a.menu:after {
-  top: 43px;
+  top: 30px;
 }
 
 .phoneSticky {
