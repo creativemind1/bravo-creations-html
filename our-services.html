@@ -352,35 +352,36 @@
 
  
 
-        <script>
-            // function openNav() {
-            //     document.getElementById("mySidepanel").style.width = "33%";
-            //     document.getElementById("mySidepanel").style.borderRight = "1px solid #cda870";
-            // }
 
-            // function closeNav() {
-            //     document.getElementById("mySidepanel").style.width = "0";
-            //     document.getElementById("mySidepanel").style.borderRight = "none";
+    </div>
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script>
+        // function openNav() {
+        //     document.getElementById("mySidepanel").style.width = "33%";
+        //     document.getElementById("mySidepanel").style.borderRight = "1px solid #cda870";
+        // }
 
-            // }
+        // function closeNav() {
+        //     document.getElementById("mySidepanel").style.width = "0";
+        //     document.getElementById("mySidepanel").style.borderRight = "none";
+
+        // }
 
             const $menu = $('.dropdown');
 
-$(document).mouseup(e => {
-    if (!$menu.is(e.target) // if the target of the click isn't the container...
-        && $menu.has(e.target).length === 0) // ... nor a descendant of the container
-    {
-        $menu.removeClass('is-active');
-    }
-});
+            $(document).mouseup(e => {
+                if (!$menu.is(e.target) // if the target of the click isn't the container...
+                    && $menu.has(e.target).length === 0) // ... nor a descendant of the container
+                {
+                    $menu.removeClass('is-active');
+                }
+            });
 
-$('.toggle').on('click', () => {
-    $menu.toggleClass('is-active');
-});
+            $('.toggle').on('click', () => {
+                $menu.toggleClass('is-active');
+            });
         </script>
-    </div>
-
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
     <script>
         $(document).on('click', '.servicesBody .swiper-slide-active .services a', function () {
             var theClass = $(this).attr('class');
