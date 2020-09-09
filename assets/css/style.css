@@ -1506,6 +1506,11 @@ button.accordion:after {
   pointer-events: none;
 }
 
+.is-active .sidepanel {
+  width: 33%;
+  border-right: 1px solid #cda870;
+}
+
 @media only screen and (min-width: 1800px) {
   .map iframe {
     padding: 10px;

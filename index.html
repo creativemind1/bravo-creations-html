@@ -29,10 +29,10 @@
         <div class="main-section">
             <header>
                 <div class="container">
-                    <div class="box">
-                        <a href="javascript:void(0);" class="menu" onclick="openNav()">Menu</a>
+                    <div class="box dropdown">
+                        <a href="javascript:void(0);" class="toggle menu">Menu</a>
                         <div id="mySidepanel" class="sidepanel">
-                            <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+                            <a href="javascript:void(0)" class="closebtn toggle">×</a>
                             <div class="sideBar">
                                 <a href="./index.html"><span>01</span>Home</a>
                                 <a href="./our-services.html"><span>02</span>Services</a>
@@ -42,7 +42,7 @@
                                 <a href="./faq.html"><span>06</span>F.A.Q</a>
                                 <a href="./about-us.html"><span>07</span>About Us</a>
                                 <a href="./contact-us.html"><span>08</span>Contact Us</a>
-                                
+
                             </div>
                         </div>
                     </div>
@@ -91,6 +91,9 @@
         </div>
     </div>
 
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
     <!-- Swiper JS -->
     <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 
@@ -100,8 +103,8 @@
             spaceBetween: 10,
             effect: 'fade',
             autoplay: {
-            delay: 4000,
-            disableOnInteraction: false,
+                delay: 4000,
+                disableOnInteraction: false,
             },
             pagination: {
                 el: '.swiper-pagination',
@@ -114,15 +117,29 @@
         });
     </script>
     <script>
-        function openNav() {
-            document.getElementById("mySidepanel").style.width = "33%";
-            document.getElementById("mySidepanel").style.borderRight = "1px solid #cda870";
-        }
+        // function openNav() {
+        //     document.getElementById("mySidepanel").style.width = "33%";
+        //     document.getElementById("mySidepanel").style.borderRight = "1px solid #cda870";
+        // }
 
-        function closeNav() {
-            document.getElementById("mySidepanel").style.width = "0";
-            document.getElementById("mySidepanel").style.borderRight = "none";
-        }
+        // function closeNav() {
+        //     document.getElementById("mySidepanel").style.width = "0";
+        //     document.getElementById("mySidepanel").style.borderRight = "none";
+        // }
+
+        const $menu = $('.dropdown');
+
+        $(document).mouseup(e => {
+            if (!$menu.is(e.target) // if the target of the click isn't the container...
+                && $menu.has(e.target).length === 0) // ... nor a descendant of the container
+            {
+                $menu.removeClass('is-active');
+            }
+        });
+
+        $('.toggle').on('click', () => {
+            $menu.toggleClass('is-active');
+        });
     </script>
 </body>
 
