@@ -1226,6 +1226,15 @@ button.accordion:after {
   flex: 1;
 }
 
+.ourServices .swiper-container{
+  z-index: 9;
+}
+
+.servicesBody .container > .box{
+position: relative;
+z-index: 10;
+}
+
 .ourServices > img {
   position: absolute;
   top: -28px;
