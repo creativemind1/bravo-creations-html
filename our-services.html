@@ -17,10 +17,10 @@
         <div class="main-section">
             <header>
                 <div class="container container-1">
-                    <div class="box">
-                        <a href="javascript:void(0);" class="menu" onclick="openNav()"> Menu</a>
+                    <div class="box dropdown">
+                        <a href="javascript:void(0);" class="toggle menu"> Menu</a>
                         <div id="mySidepanel" class="sidepanel">
-                            <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+                            <a href="javascript:void(0)" class="closebtn toggle">×</a>
                             <div class="sideBar">
                                 <a href="./index.html"><span>01</span>Home</a>
                                 <a href="./our-services.html"><span>02</span>Services</a>
@@ -168,10 +168,10 @@
             <div class="main-section">
                 <header>
                     <div class="container container-1">
-                        <div class="box">
-                            <a href="javascript:void(0);" class="menu" onclick="openNav()"> Menu</a>
+                        <div class="box dropdown">
+                            <a href="javascript:void(0);" class="toggle menu"> Menu</a>
                             <div id="mySidepanel" class="sidepanel">
-                                <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+                                <a href="javascript:void(0)" class="closebtn toggle">×</a>
                                 <div class="sideBar">
                                     <a href="./index.html"><span>01</span>Home</a>
                                     <a href="./our-services.html"><span>02</span>Services</a>
@@ -443,16 +443,30 @@
         </script>
 
         <script>
-            function openNav() {
-                document.getElementById("mySidepanel").style.width = "33%";
-                document.getElementById("mySidepanel").style.borderRight = "1px solid #cda870";
-            }
+            // function openNav() {
+            //     document.getElementById("mySidepanel").style.width = "33%";
+            //     document.getElementById("mySidepanel").style.borderRight = "1px solid #cda870";
+            // }
 
-            function closeNav() {
-                document.getElementById("mySidepanel").style.width = "0";
-                document.getElementById("mySidepanel").style.borderRight = "none";
+            // function closeNav() {
+            //     document.getElementById("mySidepanel").style.width = "0";
+            //     document.getElementById("mySidepanel").style.borderRight = "none";
 
-            }
+            // }
+
+            const $menu = $('.dropdown');
+
+$(document).mouseup(e => {
+    if (!$menu.is(e.target) // if the target of the click isn't the container...
+        && $menu.has(e.target).length === 0) // ... nor a descendant of the container
+    {
+        $menu.removeClass('is-active');
+    }
+});
+
+$('.toggle').on('click', () => {
+    $menu.toggleClass('is-active');
+});
         </script>
     </div>
 
@@ -509,18 +523,31 @@
     </script>
 
     <script>
-        function openNav() {
-            document.getElementById("mySidepanel").style.width = "33%";
-            document.getElementById("mySidepanel").style.borderRight =
-                "1px solid #cda870";
-        }
+        // function openNav() {
+        //     document.getElementById("mySidepanel").style.width = "33%";
+        //     document.getElementById("mySidepanel").style.borderRight =
+        //         "1px solid #cda870";
+        // }
 
-        function closeNav() {
-            document.getElementById("mySidepanel").style.width = "0";
-            document.getElementById("mySidepanel").style.borderRight =
-                "none";
+        // function closeNav() {
+        //     document.getElementById("mySidepanel").style.width = "0";
+        //     document.getElementById("mySidepanel").style.borderRight =
+        //         "none";
 
-        }
+        // }
+        const $menu = $('.dropdown');
+
+$(document).mouseup(e => {
+    if (!$menu.is(e.target) // if the target of the click isn't the container...
+        && $menu.has(e.target).length === 0) // ... nor a descendant of the container
+    {
+        $menu.removeClass('is-active');
+    }
+});
+
+$('.toggle').on('click', () => {
+    $menu.toggleClass('is-active');
+});
     </script>
 
 </body>

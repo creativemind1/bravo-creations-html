@@ -1342,7 +1342,7 @@ button.accordion:after {
 }
 
 .service-prev,
-.service-next {
+.service-next,.test-prev,.test-next,.testimonal-footer .social-media1  {
   position: relative;
   z-index: 2;
 }
