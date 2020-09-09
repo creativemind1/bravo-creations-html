@@ -362,7 +362,12 @@
                     // console.log(event.target, '==event==')
                     // alert();
                     var myAction = $(this).attr('id');
-                    scrollToDownAfterSeconds(event, this, myAction);
+                    if (myAction === 'eventAction') {
+                        var getIcon = $(this).find('span').attr('class');
+                        $(".jewel-vector > div > span").attr('class', getIcon);
+                        $(".jewel-vector > div > span").addClass('mainIcon');
+                    }
+                    scrollToDownAfterSeconds(event, this, myAction, getIcon);
 
                 });</script>
         <script>
@@ -379,7 +384,7 @@
                     if (target.length) {
                         // Only prevent default if animation is actually gonna happen
                         event.preventDefault();
-                        var actionTimeout = myAction === 'eventAction' ? 1500 : 0;
+                        var actionTimeout = myAction === 'eventAction' ? 1000 : 0;
                         setTimeout(function () {
                             $('html, body').animate({
                                 scrollTop: target.offset().top
