@@ -1090,6 +1090,7 @@ button.accordion:after {
   padding: 35px;
   cursor: pointer;
   text-align: start;
+  position: relative;
 }
 
 .logo-num {
@@ -1124,6 +1125,19 @@ button.accordion:after {
   top: -8px;
   right: -10px;
   opacity: 0.2;
+}
+
+.side-bar::before{
+  position: absolute;
+  content: '';
+  width: 1px;
+  height: 10px;
+  border-right: 1px dashed #fff;
+  padding: 10px;
+  bottom: 0px;
+  top: -40px;
+  opacity: 0.2;
+  left: 48px;
 }
 
 .num {
