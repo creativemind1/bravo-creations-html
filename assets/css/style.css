@@ -1240,7 +1240,7 @@ button.accordion:after {
   flex: 1;
 }
 
-.ourServices .swiper-container{
+.ourServices .swiper-container .swiper-slide{
   z-index: 9;
 }
 
