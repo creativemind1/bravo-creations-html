@@ -1100,9 +1100,9 @@ button.accordion:after {
   left: -35px;
 }
 
-.logo-num::before{
+.logo-num::before {
   position: absolute;
-  content: '';
+  content: "";
   width: 5px;
   height: 5px;
   bottom: 5px;
@@ -1113,9 +1113,9 @@ button.accordion:after {
   opacity: 0.2;
 }
 
-.logo-num::after{
+.logo-num::after {
   position: absolute;
-  content: '';
+  content: "";
   width: 1px;
   height: 1px;
   border: 1px solid #fff;
@@ -1127,9 +1127,9 @@ button.accordion:after {
   opacity: 0.2;
 }
 
-.side-bar::before{
+.side-bar::before {
   position: absolute;
-  content: '';
+  content: "";
   width: 1px;
   height: 10px;
   border-right: 1px dashed #fff;
@@ -1151,7 +1151,7 @@ button.accordion:after {
 }
 
 .side-bar > span {
-  padding: 50px 34px;
+  padding: 25px 34px;
   opacity: 0.5;
 }
 
@@ -1240,13 +1240,13 @@ button.accordion:after {
   flex: 1;
 }
 
-.ourServices .swiper-container{
+.ourServices .swiper-container {
   z-index: 9;
 }
 
-.servicesBody .container > .box{
-position: relative;
-z-index: 10;
+.servicesBody .container > .box {
+  position: relative;
+  z-index: 10;
 }
 
 .ourServices > img {
@@ -1365,7 +1365,12 @@ z-index: 10;
 }
 
 .service-prev,
-.service-next,.test-prev,.test-next,.testimonal-footer .social-media1,.test-main .quote-text,.test-main .register{
+.service-next,
+.test-prev,
+.test-next,
+.testimonal-footer .social-media1,
+.test-main .quote-text,
+.test-main .register {
   position: relative;
   z-index: 2;
 }
@@ -1507,7 +1512,7 @@ z-index: 10;
 
 .swiper-slide.swiper-slide-next .logo-num img,
 .swiper-slide.swiper-slide-prev .logo-num img {
-  opacity: 0.2;
+  opacity: 0.15;
 }
 
 .swiper-slide.swiper-slide-next .logo-num .num,
@@ -1553,9 +1558,9 @@ z-index: 10;
     top: -11px;
   }
   .test-main .swiper-slide {
-   width: 750px!important;
+    width: 750px !important;
   }
- .test-main .swiper-wrapper{
-   margin-left: 100px;
- }
+  .test-main .swiper-wrapper {
+    margin-left: 100px;
+  }
 }
