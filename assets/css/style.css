@@ -900,7 +900,7 @@ h3 i {
 }
 
 .userReview {
-  padding: 67px 37px 0;
+  padding: 67px 37px 30px;
   text-align: center;
   line-height: 28px;
 }
@@ -1365,7 +1365,7 @@ z-index: 10;
 }
 
 .service-prev,
-.service-next,.test-prev,.test-next,.testimonal-footer .social-media1  {
+.service-next,.test-prev,.test-next,.testimonal-footer .social-media1,.test-main .quote-text,.test-main .register{
   position: relative;
   z-index: 2;
 }
@@ -1552,4 +1552,13 @@ z-index: 10;
   .sticky {
     top: -11px;
   }
+  .test-main .swiper-slide {
+   width: 750px!important;
+  }
+  .logo-user{
+    margin: 30% auto;
+  }
+ .test-main .swiper-slide-active{
+   margin-left: 100px!important;
+ }
 }
