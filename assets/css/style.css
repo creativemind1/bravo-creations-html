@@ -903,6 +903,7 @@ h3 i {
   padding: 67px 37px 30px;
   text-align: center;
   line-height: 28px;
+  position: relative;
 }
 
 .userReview h6,
@@ -917,11 +918,10 @@ h3 i {
 
 .logo-user {
   position: absolute;
-  top: 0;
   left: 0;
   right: 0;
-  bottom: 0;
-  margin: 21% auto;
+  top: -50px;
+  margin: 0 auto;
 }
 
 .testimonal-footer {
@@ -1554,9 +1554,6 @@ z-index: 10;
   }
   .test-main .swiper-slide {
    width: 750px!important;
-  }
-  .logo-user{
-    margin: 30% auto;
   }
  .test-main .swiper-slide-active{
    margin-left: 100px!important;
