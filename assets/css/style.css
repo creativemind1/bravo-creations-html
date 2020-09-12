@@ -1555,7 +1555,7 @@ z-index: 10;
   .test-main .swiper-slide {
    width: 750px!important;
   }
- .test-main .swiper-slide-active{
-   margin-left: 100px!important;
+ .test-main .swiper-wrapper{
+   margin-left: 100px;
  }
 }
