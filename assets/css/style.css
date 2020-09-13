@@ -1072,7 +1072,7 @@ button.accordion:after {
 .production-sideBar {
   width: 33%;
   bottom: 0;
-  background: #000;
+  background: #18191a;
   height: 100vh;
   position: absolute;
   top: 0;
@@ -1162,8 +1162,11 @@ button.accordion:after {
   width: 100%;
   height: 100px;
   z-index: 9999;
-  background: rgb(0 0 0 / 98%);
-  background: linear-gradient(90deg, rgb(4 3 3 / 69%) 23%, rgb(41 32 32) 91%);
+  background: linear-gradient(
+    90deg,
+    rgb(25 26 28 / 71%) 23%,
+    rgb(20 22 25) 91%
+  );
 }
 
 .aboutUs-body {
@@ -1466,7 +1469,7 @@ button.accordion:after {
   position: -webkit-sticky;
   position: sticky;
   top: -20px;
-  background-color: #000;
+  background-color: #18191a;
   width: 95%;
   height: 45px;
 }
@@ -1499,7 +1502,7 @@ button.accordion:after {
 .sticky1 {
   position: absolute;
   bottom: -42px;
-  background-color: #000;
+  background-color: #18191a;
   width: 99%;
   height: 100px;
   left: -15px;
